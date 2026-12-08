@@ -10,3 +10,5 @@ V0.004：基底地圖互斥單選（含空白底圖）；行政界複選及透�
 V0.004：MapLibre GL JS 5.6.2；新增獨立高程色階與地形陰影（共同 DEM）；來源 https://github.com/OsmHackTW/terrain-rgb ，https://osmhacktw.github.io/terrain-rgb/tiles.json 。內政部20m資料之民間衍生圖磚，z6–12，年份未確認；非官方直接服務。色階為 P152 教學設定，非地形分類；海域可能與0m同色。陰影為強度控制，非透明度。預設兩者關閉，建議空白底圖觀察。未驗證瀏覽器、CORS、圖磚授權及行動裝置 WebGL 相容性。
 
 V0.004：水利署河川河道（https://data.gov.tw/dataset/25781）及流域（https://data.gov.tw/dataset/9823）本機圖資匯入。流域清冊列 SHP、建置日期20201007；河道清冊 API 無法取得。未內建官方幾何，未自動下載；匯入來源由使用者確認，重新整理或切換語言即清除。支援 WGS84 GeoJSON、KML、含 .prj 的 SHP ZIP（shpjs 轉換）；河道限線、流域限面；不保證資料來源或精度。政府資料開放授權條款第1版，使用時保留來源；尚未測試實際檔案、CDN、瀏覽器。
+
+V0.004.1：區分水利署 RIVERPOLY 河道面、RIVERLIN 支流線、BASIN 流域面。來源：https://gis.rchss.sinica.edu.tw/mapclub_20260718/ 。勾選後優先讀取本站 data/hydro/*.geojson（本次尚無快照），再嘗試官方 SHP 下載及轉換；失敗會取消勾選、提示重試，進階本機匯入保留。官方下載在開發環境 DNS 失敗，未驗證 CORS 或資料內容，不能視為內建完成。

@@ -7,7 +7,8 @@ const layerCatalog=[
 {id:'elevation',group:'physical',names:['高程色階','Elevation colors','標高段彩'],kind:'color-relief',opacity:0.8},
 {id:'hillshade',group:'physical',names:['地形陰影','Hillshade','陰影起伏'],kind:'hillshade',opacity:0.5},
 {id:'basin',group:'physical',names:['河川流域範圍','River basins','河川流域'],kind:'hydro',opacity:0.24},
-{id:'river',group:'physical',names:['河川河道','River channels','河道'],kind:'hydro',opacity:0.9},
+{id:'river',group:'physical',names:['河道範圍','River channel areas','河道範囲'],kind:'hydro',opacity:0.9},
+{id:'tributary',group:'physical',names:['河川支流','Tributary lines','支流'],kind:'hydro',opacity:0.9},
 {id:'CITY',group:'admin',names:['縣市界','County boundaries','県市境界'],max:17},
 {id:'TOWN',group:'admin',names:['鄉鎮市區界','Township boundaries','郷鎮市区境界'],max:17}
 ];
