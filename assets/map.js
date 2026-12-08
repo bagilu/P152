@@ -9,6 +9,7 @@ try{
 const sources={},layers=[];
 sources.dem=demSource;
 for(const d of layerCatalog){
+ if(d.kind==='landform')continue;
  if(d.kind==='transport'){
  sources[d.id]={type:'geojson',data:{type:'FeatureCollection',features:[]},attribution:'NLSC / 內政部國土測繪中心'};
  layers.push({id:d.id,type:d.point?'circle':'line',source:d.id,layout:{visibility:'none'},paint:d.point?{'circle-color':d.color,'circle-opacity':d.opacity,'circle-radius':['interpolate',['linear'],['zoom'],7,2,14,5],'circle-stroke-color':'#ffffff','circle-stroke-width':1}:{'line-color':d.color,'line-opacity':d.opacity,'line-width':['interpolate',['linear'],['zoom'],6,1,12,2.5,17,4]}});
@@ -43,6 +44,7 @@ map.on('load',()=>{
  cb.type=g.id==='base'?'radio':'checkbox';cb.name=g.id==='base'?'basemap':d.id;cb.value=d.id;cb.checked=g.id==='base'?state.base===d.id:state.overlays.has(d.id);
  label.append(cb,document.createTextNode(' '+d.names[li]));div.append(label);
  if(g.id==='base'){cb.onchange=()=>{if(cb.checked)applyBase(d.id)};}
+ else if(d.kind==='landform'){mountLandforms({map,d,div,cb,li,state});}
  else{cb.onchange=()=>{if(cb.checked)state.overlays.add(d.id);else state.overlays.delete(d.id);map.setLayoutProperty(d.id,'visibility',cb.checked?'visible':'none')};
  if(d.kind==='hydro'){mountHydroImport({map,d,div,cb,li,state});}
  if(d.kind==='transport'){mountTransport({map,d,div,cb,li,state});}

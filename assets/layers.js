@@ -9,6 +9,8 @@ const layerCatalog=[
 {id:'basin',group:'physical',names:['河川流域範圍','River basins','河川流域'],kind:'hydro',opacity:0.24},
 {id:'river',group:'physical',names:['河道範圍','River channel areas','河道範囲'],kind:'hydro',opacity:0.9},
 {id:'tributary',group:'physical',names:['河川支流','Tributary lines','支流'],kind:'hydro',opacity:0.9},
+{id:'landform-regions',group:'physical',names:['自然地理分區名稱','Landform region names','地形区名'],kind:'landform',level:'region'},
+{id:'landform-surfaces',group:'physical',names:['桃園台地階面名稱','Taoyuan terrace surface names','桃園台地の段丘面名'],kind:'landform',level:'surface'},
 {id:'CITY',group:'admin',names:['縣市界','County boundaries','県市境界'],max:17},
 {id:'TOWN',group:'admin',names:['鄉鎮市區界','Township boundaries','郷鎮市区境界'],max:17},
 {"id":"national","names":["高速公路","National freeways","国道高速道路"],"color":"#c94e31","dataset":73232,"point":false,"group":"transport","kind":"transport","opacity":0.95},

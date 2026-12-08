@@ -1,0 +1,259 @@
+{
+  "version": "0.006",
+  "note": "Editorial label anchors only; not surveyed points, centroids or polygons. No geographic boundaries claimed.",
+  "units": [
+    {
+      "id": "linkou",
+      "names": [
+        "林口台地",
+        "Linkou Terrace",
+        "林口台地"
+      ],
+      "anchor": [
+        121.37,
+        25.075
+      ],
+      "type": "terrace",
+      "source": "https://www.wra.gov.tw/NewsRiverNoun_Content.aspx?n=25142&s=2432",
+      "summary": [
+        "位於臺北盆地西側，與桃園台地相鄰。",
+        "West of the Taipei Basin, adjacent to Taoyuan terraces.",
+        "台北盆地の西側に位置し、桃園台地に隣接する。"
+      ],
+      "accuracy": "approximate_label_anchor",
+      "boundaryStatus": "not_digitized",
+      "reviewStatus": "pending",
+      "parent": null
+    },
+    {
+      "id": "taoyuan",
+      "names": [
+        "桃園台地群",
+        "Taoyuan Terrace Group",
+        "桃園台地群"
+      ],
+      "anchor": [
+        121.19,
+        24.96
+      ],
+      "type": "terrace",
+      "source": "https://gis.rchss.sinica.edu.tw/mapclub_20260911/",
+      "summary": [
+        "古石門溪沖積扇經抬升、河道遷移及下切形成多個階面。",
+        "An ancestral Shimen River fan evolved into multiple surfaces through uplift, channel migration and incision.",
+        "古石門渓の扇状地が隆起・河道移動・下刻を経て複数の段丘面となった。"
+      ],
+      "accuracy": "approximate_label_anchor",
+      "boundaryStatus": "not_digitized",
+      "reviewStatus": "pending",
+      "parent": null
+    },
+    {
+      "id": "hukou",
+      "names": [
+        "湖口台地",
+        "Hukou Terrace",
+        "湖口台地"
+      ],
+      "anchor": [
+        121.07,
+        24.88
+      ],
+      "type": "terrace",
+      "source": "https://www.vac.gov.tw/cp-426-5204-205.html",
+      "summary": [
+        "新竹北部東西向延伸的台地，已受河流切割。",
+        "An east–west terrace in northern Hsinchu, dissected by streams.",
+        "新竹北部を東西に延び、河川によって開析された台地。"
+      ],
+      "accuracy": "approximate_label_anchor",
+      "boundaryStatus": "not_digitized",
+      "reviewStatus": "pending",
+      "parent": null
+    },
+    {
+      "id": "feifeng",
+      "names": [
+        "飛鳳山丘陵",
+        "Feifengshan Hills",
+        "飛鳳山丘陵"
+      ],
+      "anchor": [
+        121.1,
+        24.79
+      ],
+      "type": "hill",
+      "source": "https://www.vac.gov.tw/cp-426-5204-205.html",
+      "summary": [
+        "位於新竹丘陵地帶，可與附近河谷及平原比較。",
+        "Part of the Hsinchu hills; compare with adjacent valleys and plains.",
+        "新竹の丘陵地帯。周辺の谷や平野と比較できる。"
+      ],
+      "accuracy": "approximate_label_anchor",
+      "boundaryStatus": "not_digitized",
+      "reviewStatus": "pending",
+      "parent": null
+    },
+    {
+      "id": "zhudong",
+      "names": [
+        "竹東丘陵",
+        "Zhudong Hills",
+        "竹東丘陵"
+      ],
+      "anchor": [
+        120.99,
+        24.73
+      ],
+      "type": "hill",
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=167086&indexCode=Culture_Object",
+      "summary": [
+        "頭前溪與中港溪之間的切割台地。",
+        "Dissected terrace between the Touqian and Zhonggang rivers.",
+        "頭前渓と中港渓の間にある開析台地。"
+      ],
+      "accuracy": "approximate_label_anchor",
+      "boundaryStatus": "not_digitized",
+      "reviewStatus": "pending",
+      "parent": null
+    },
+    {
+      "id": "hsinchu",
+      "names": [
+        "新竹沖積平原",
+        "Hsinchu Alluvial Plain",
+        "新竹沖積平野"
+      ],
+      "anchor": [
+        120.98,
+        24.82
+      ],
+      "type": "plain",
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=167085&indexCode=Culture_Object",
+      "summary": [
+        "由鳳山溪、頭前溪與客雅溪等河流堆積形成。",
+        "Built by deposits from rivers including the Fengshan, Touqian and Keya.",
+        "鳳山渓・頭前渓・客雅渓などの堆積によって形成された。"
+      ],
+      "accuracy": "approximate_label_anchor",
+      "boundaryStatus": "not_digitized",
+      "reviewStatus": "pending",
+      "parent": null
+    },
+    {
+      "id": "fugang",
+      "names": [
+        "富岡面",
+        "Fugang surface",
+        "富岡面"
+      ],
+      "anchor": [
+        121.082,
+        24.936
+      ],
+      "type": "surface",
+      "source": "https://gis.rchss.sinica.edu.tw/mapclub_20260911/",
+      "summary": [
+        "桃園台地群主要階面之一；標示位置僅為教學參考，未完成階崖數化。",
+        "One of the major Taoyuan terrace surfaces; label position is illustrative, scarps not digitized.",
+        "桃園台地群の主要面の一つ。表示位置は参考で、段丘崖は未数値化。"
+      ],
+      "accuracy": "approximate_label_anchor",
+      "boundaryStatus": "not_digitized",
+      "reviewStatus": "pending",
+      "parent": "taoyuan"
+    },
+    {
+      "id": "yangmei",
+      "names": [
+        "楊梅面",
+        "Yangmei surface",
+        "楊梅面"
+      ],
+      "anchor": [
+        121.135,
+        24.91
+      ],
+      "type": "surface",
+      "source": "https://gis.rchss.sinica.edu.tw/mapclub_20260911/",
+      "summary": [
+        "桃園台地群主要階面之一；標示位置僅為教學參考，未完成階崖數化。",
+        "One of the major Taoyuan terrace surfaces; label position is illustrative, scarps not digitized.",
+        "桃園台地群の主要面の一つ。表示位置は参考で、段丘崖は未数値化。"
+      ],
+      "accuracy": "approximate_label_anchor",
+      "boundaryStatus": "not_digitized",
+      "reviewStatus": "pending",
+      "parent": "taoyuan"
+    },
+    {
+      "id": "dalun",
+      "names": [
+        "大崙面",
+        "Dalun surface",
+        "大崙面"
+      ],
+      "anchor": [
+        121.175,
+        24.975
+      ],
+      "type": "surface",
+      "source": "https://gis.rchss.sinica.edu.tw/mapclub_20260911/",
+      "summary": [
+        "桃園台地群主要階面之一；標示位置僅為教學參考，未完成階崖數化。",
+        "One of the major Taoyuan terrace surfaces; label position is illustrative, scarps not digitized.",
+        "桃園台地群の主要面の一つ。表示位置は参考で、段丘崖は未数値化。"
+      ],
+      "accuracy": "approximate_label_anchor",
+      "boundaryStatus": "not_digitized",
+      "reviewStatus": "pending",
+      "parent": "taoyuan"
+    },
+    {
+      "id": "zhongli",
+      "names": [
+        "中壢面",
+        "Zhongli surface",
+        "中壢面"
+      ],
+      "anchor": [
+        121.225,
+        24.965
+      ],
+      "type": "surface",
+      "source": "https://gis.rchss.sinica.edu.tw/mapclub_20260911/",
+      "summary": [
+        "桃園台地群主要階面之一；標示位置僅為教學參考，未完成階崖數化。",
+        "One of the major Taoyuan terrace surfaces; label position is illustrative, scarps not digitized.",
+        "桃園台地群の主要面の一つ。表示位置は参考で、段丘崖は未数値化。"
+      ],
+      "accuracy": "approximate_label_anchor",
+      "boundaryStatus": "not_digitized",
+      "reviewStatus": "pending",
+      "parent": "taoyuan"
+    },
+    {
+      "id": "taoyuan-surface",
+      "names": [
+        "桃園面",
+        "Taoyuan surface",
+        "桃園面"
+      ],
+      "anchor": [
+        121.3,
+        24.995
+      ],
+      "type": "surface",
+      "source": "https://gis.rchss.sinica.edu.tw/mapclub_20260911/",
+      "summary": [
+        "桃園台地群主要階面之一；標示位置僅為教學參考，未完成階崖數化。",
+        "One of the major Taoyuan terrace surfaces; label position is illustrative, scarps not digitized.",
+        "桃園台地群の主要面の一つ。表示位置は参考で、段丘崖は未数値化。"
+      ],
+      "accuracy": "approximate_label_anchor",
+      "boundaryStatus": "not_digitized",
+      "reviewStatus": "pending",
+      "parent": "taoyuan"
+    }
+  ]
+}
