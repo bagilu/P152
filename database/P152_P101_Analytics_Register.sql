@@ -1,0 +1,3 @@
+-- P101 administrator only; not a P152 migration.
+INSERT INTO p101_analytics."TblP101AnalyticsProjects" (project_code, canonical_origin, enabled) VALUES ('P152','https://bagilu.github.io',true) ON CONFLICT (project_code) DO UPDATE SET canonical_origin=EXCLUDED.canonical_origin, enabled=EXCLUDED.enabled;
+SELECT project_code,canonical_origin,enabled FROM p101_analytics."TblP101AnalyticsProjects" WHERE project_code='P152';
