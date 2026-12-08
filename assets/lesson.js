@@ -3,8 +3,8 @@ async function mountLesson({map,li,panel,layerCatalog}){
  const root=document.querySelector('#lesson-panel'),tr=a=>a[li];root.hidden=false;
  const heading=document.createElement('h2');heading.id='lesson-heading';heading.textContent=tr(['載入課程…','Loading lesson…','授業読込中…']);root.append(heading);
  try{
- const response=await fetch('data/lessons/terrace.json?v=0.007');if(!response.ok)throw Error('lesson unavailable');const course=await response.json();
- const badge=document.createElement('p');badge.className='lesson-note';badge.textContent=tr(['教材草稿・尚未確認授課教師','Draft • instructor not yet confirmed','教材案・担当教員未定']);root.append(badge);
+ const response=await fetch('data/lessons/terrace.json?v=0.008');if(!response.ok)throw Error('lesson unavailable');const course=await response.json();
+ const badge=document.createElement('p');badge.className='lesson-note';badge.textContent=tr(['教材草稿・尚未確認授課教師','Draft • instructor not yet confirmed','教材案・担当教員未定']);root.append(badge); const credits=document.createElement('div');credits.className='lesson-credits';root.append(credits);mountCourseCredits(credits,course.id);
  const progress=document.createElement('p');progress.className='lesson-progress';root.append(progress);
  const content=document.createElement('div');content.className='lesson-content';root.append(content);
  const nav=document.createElement('div');nav.className='lesson-nav';root.append(nav);

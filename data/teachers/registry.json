@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "teachers": [],
+  "assignments": [],
+  "courses": [
+    {
+      "id": "1",
+      "title": [
+        "什麼是台地？",
+        "What is a terrace?",
+        "台地とは？"
+      ],
+      "href": "explore.html?lesson=1",
+      "reviewStatus": "draft"
+    }
+  ]
+}
