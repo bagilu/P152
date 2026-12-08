@@ -8,7 +8,7 @@ function mountLandforms({map,d,div,cb,li,state}){
  const tr=a=>a[li];let markers=[],enabled=false;
  const info=document.createElement('p');info.className='layer-hint';info.textContent=tr(['名稱位置為概略教學標示；尚無分區邊界。','Approximate educational label positions; boundaries not digitized.','概略の学習用地名。境界は未数値化。']);div.append(info);
  const note=document.createElement('p');note.className='layer-hint';note.setAttribute('role','status');div.append(note);
- function sync(){for(const m of markers)m.getElement().hidden=!enabled||(d.level==='surface'&&map.getZoom()<10);}
+ function sync(){for(const m of markers){const hidden=!enabled||(d.level==='surface'&&map.getZoom()<10);m.getElement().hidden=hidden;if(hidden&&m.getPopup()?.isOpen())m.togglePopup();}}
  map.on('zoomend',sync);
  cb.onchange=async()=>{enabled=cb.checked;if(!enabled){state.overlays.delete(d.id);sync();return;}cb.disabled=true;try{
  if(!markers.length){const units=await loadLandformCatalog();for(const u of units.filter(u=>d.level==='surface'?u.type==='surface':u.type!=='surface')){

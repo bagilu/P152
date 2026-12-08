@@ -34,3 +34,5 @@ V0.006.2 REVIEW：檢查草稿與正式來源分離、失敗提示、頂點、�
 V0.007 REVIEW：待測6步切換及前後步、異步名稱圖層、地圖重現、問答回饋、教材收合、手機、三語及教師審閱。未驗收。自由探索保留原工作區。課程步驟不要求尚未部署的河川、交通或分區多邊形。
 
 V0.008 REVIEW：空清冊、公開同意與署名旗標、角色多對多、課程雙向連結、三語回退、無私有資料、撤回公開流程需測試。尚未取得真實教師資料及同意，不宣稱正式教師參與或 SDS 驗收完成。
+
+V0.009 repository inventory checked. Code-level fixes only; browser regression pending. See ReleaseGate.md. No SDS compliance claim.
