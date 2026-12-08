@@ -1,0 +1,1 @@
+(()=>{const img=document.querySelector('#home-hero-image');if(!img)return;function fallback(){if(img.dataset.fallback)return;img.dataset.fallback='1';img.src='assets/hero.jpg';img.removeAttribute('width');img.removeAttribute('height');}img.addEventListener('error',fallback);if(img.complete&&!img.naturalWidth)fallback();})();

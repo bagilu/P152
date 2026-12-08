@@ -36,3 +36,5 @@ V0.007 REVIEW：待測6步切換及前後步、異步名稱圖層、地圖重現
 V0.008 REVIEW：空清冊、公開同意與署名旗標、角色多對多、課程雙向連結、三語回退、無私有資料、撤回公開流程需測試。尚未取得真實教師資料及同意，不宣稱正式教師參與或 SDS 驗收完成。
 
 V0.009 repository inventory checked. Code-level fixes only; browser regression pending. See ReleaseGate.md. No SDS compliance claim.
+
+V0.009.1：首頁版面及三語概念插畫註記已修改；高解析度 JPG 待上傳、瀏覽器及手機視覺待驗收。

@@ -14,3 +14,5 @@ Repository inventory verified: hydro and transport directories contain README on
 - [ ] Complete SDS v4.0 source-based audit and accessibility checks.
 
 V0.009 fixes asynchronous layer-state reconciliation when lesson steps change, hiding stale label popups, hiding credits when minimizing lesson, and fallback when localStorage unavailable. These are code changes, not browser test passes.
+
+V0.009.1 update: approved hero prepared as 1672×941 JPG; upload to assets/hero-atlas.jpg still required. Other gates unchanged.
