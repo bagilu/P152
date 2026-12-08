@@ -8,8 +8,14 @@ const blankNames=['空白底圖','Blank basemap','白地図'];
 try{
 const sources={},layers=[];
 sources.dem=demSource;
+registerSlopeProtocol();
 for(const d of layerCatalog){
  if(d.kind==='landform')continue;
+ if(d.kind==='terrain-raster'){
+ sources[d.id]=terrainRasterSource(d.id);
+ layers.push({id:d.id,type:'raster',source:d.id,layout:{visibility:'none'},paint:{'raster-opacity':d.opacity,'raster-resampling':'nearest'}});
+ continue;
+ }
  if(d.kind==='transport'){
  sources[d.id]={type:'geojson',data:{type:'FeatureCollection',features:[]},attribution:'NLSC / 內政部國土測繪中心'};
  layers.push({id:d.id,type:d.point?'circle':'line',source:d.id,layout:{visibility:'none'},paint:d.point?{'circle-color':d.color,'circle-opacity':d.opacity,'circle-radius':['interpolate',['linear'],['zoom'],7,2,14,5],'circle-stroke-color':'#ffffff','circle-stroke-width':1}:{'line-color':d.color,'line-opacity':d.opacity,'line-width':['interpolate',['linear'],['zoom'],6,1,12,2.5,17,4]}});
@@ -46,6 +52,7 @@ map.on('load',()=>{
  if(g.id==='base'){cb.onchange=()=>{if(cb.checked)applyBase(d.id)};}
  else if(d.kind==='landform'){mountLandforms({map,d,div,cb,li,state});}
  else{cb.onchange=()=>{if(cb.checked)state.overlays.add(d.id);else state.overlays.delete(d.id);map.setLayoutProperty(d.id,'visibility',cb.checked?'visible':'none')};
+ if(d.kind==='terrain-raster')mountTerrainInfo({map,d,div,cb,li});
  if(d.kind==='hydro'){mountHydroImport({map,d,div,cb,li,state});}
  if(d.kind==='transport'){mountTransport({map,d,div,cb,li,state});}
  const range=document.createElement('input');range.type='range';range.min=0;range.max=100;range.value=Math.round((d.opacity??1)*100);range.setAttribute('aria-label',d.names[li]+' '+(d.kind==='hillshade'?['陰影強度','Shading intensity','陰影の強さ'][li]:t(18)));range.oninput=()=>map.setPaintProperty(d.id,d.kind==='hillshade'?'hillshade-exaggeration':d.kind==='color-relief'?'color-relief-opacity':d.kind==='hydro'?(d.id!=='tributary'?'fill-opacity':'line-opacity'):d.kind==='transport'?(d.point?'circle-opacity':'line-opacity'):'raster-opacity',Number(range.value)/100);div.append(range);}

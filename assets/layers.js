@@ -6,6 +6,8 @@ const layerCatalog=[
 {id:'PHOTO2',group:'base',names:['正射影像','Orthophoto','正射画像'],max:19},
 {id:'elevation',group:'physical',names:['高程色階','Elevation colors','標高段彩'],kind:'color-relief',opacity:0.8},
 {id:'hillshade',group:'physical',names:['地形陰影','Hillshade','陰影起伏'],kind:'hillshade',opacity:0.5},
+{id:'slope',group:'physical',names:['坡度圖（教學估算）','Slope (educational estimate)','傾斜図（学習用推定）'],kind:'terrain-raster',opacity:0.85},
+{id:'cs',group:'physical',names:['CS 地形圖（官方20m）','CS terrain (official 20m)','CS立体図（公式20m）'],kind:'terrain-raster',opacity:0.9},
 {id:'basin',group:'physical',names:['河川流域範圍','River basins','河川流域'],kind:'hydro',opacity:0.24},
 {id:'river',group:'physical',names:['河道範圍','River channel areas','河道範囲'],kind:'hydro',opacity:0.9},
 {id:'tributary',group:'physical',names:['河川支流','Tributary lines','支流'],kind:'hydro',opacity:0.9},
