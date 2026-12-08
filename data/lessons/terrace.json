@@ -1,0 +1,227 @@
+{
+  "id": "1",
+  "reviewStatus": "draft",
+  "teacherIds": [],
+  "title": [
+    "什麼是台地？",
+    "What is a terrace?",
+    "台地とは？"
+  ],
+  "steps": [
+    {
+      "title": [
+        "從熟悉的地圖出發",
+        "Start with a familiar map",
+        "身近な地図から"
+      ],
+      "body": [
+        "找到桃園、中壢與楊梅。這些聚落並不一定位於相同高度。台地是一種相對周圍較高、頂面較平緩的地形，不由單一海拔數字定義。",
+        "Locate Taoyuan, Zhongli and Yangmei. They need not lie at the same elevation. A terrace is relatively elevated with a comparatively gentle surface; no single altitude defines it.",
+        "桃園・中壢・楊梅を探そう。標高は同じとは限らない。台地は周囲より高く、上面が比較的平坦な地形で、単一の標高では定義できない。"
+      ],
+      "task": [
+        "試著找出三個聚落，再進入下一步。",
+        "Find the three settlements, then continue.",
+        "3つの集落を探してから次へ。"
+      ],
+      "base": "EMAP6_OPENDATA",
+      "overlays": [],
+      "center": [
+        121.2,
+        24.96
+      ],
+      "zoom": 10
+    },
+    {
+      "title": [
+        "高程不等於地形",
+        "Elevation is not landform",
+        "標高と地形は別"
+      ],
+      "body": [
+        "比較沿海低地與內陸高處。高程色階表示海拔高度，而非台地的正式範圍。",
+        "Compare coastal lowlands and inland higher ground. Elevation colors show altitude, not official terrace boundaries.",
+        "海岸低地と内陸の高所を比べよう。段彩は標高を示し、台地境界ではない。"
+      ],
+      "task": [
+        "觀察色彩變化，再判斷哪些地方可能有較大的高程差。",
+        "Inspect color changes and identify possible elevation contrasts.",
+        "色の変化から標高差が大きそうな場所を探そう。"
+      ],
+      "base": "blank",
+      "overlays": [
+        "elevation"
+      ],
+      "center": [
+        121.17,
+        24.96
+      ],
+      "zoom": 10
+    },
+    {
+      "title": [
+        "辨認地形起伏",
+        "Recognize relief",
+        "起伏を読み取る"
+      ],
+      "body": [
+        "地形陰影以模擬光照呈現山脊、谷地和陡坎。台地的頂面通常較平緩，但邊緣可能較陡。陰影不代表實際坡度值。",
+        "Hillshade simulates illumination to reveal ridges, valleys and scarps. Terrace tops are often gentle, while edges may be steeper. Shade is not a measured slope value.",
+        "陰影図は模擬光で尾根・谷・崖を示す。台地面は比較的緩く、縁辺は急なことがある。陰影は傾斜角ではない。"
+      ],
+      "task": [
+        "比較平緩區與地形起伏明顯的區域。",
+        "Compare gentle surfaces and areas of stronger relief.",
+        "平坦部と起伏の大きい場所を比較しよう。"
+      ],
+      "base": "blank",
+      "overlays": [
+        "elevation",
+        "hillshade"
+      ],
+      "center": [
+        121.18,
+        24.93
+      ],
+      "zoom": 11
+    },
+    {
+      "title": [
+        "尋找階崖",
+        "Look for scarps",
+        "段丘崖を探す"
+      ],
+      "body": [
+        "坡度圖顯示地表傾斜角的估算。連續的較陡帶可能是階崖，但須結合其他地形證據判讀。此坡度圖會隨尺度改變，非正式測繪分級。",
+        "Slope estimates surface inclination. Continuous steeper bands may indicate scarps, but require other evidence. This slope layer is scale-dependent, not an official survey classification.",
+        "傾斜図は傾斜角の推定値。急傾斜帯は段丘崖の候補だが、他の証拠も必要。縮尺依存の推定で公式区分ではない。"
+      ],
+      "task": [
+        "試著找出平緩面旁的陡坡帶。若坡度圖無法載入，可返回陰影圖比較。",
+        "Look for steeper bands beside gentle surfaces. If slope tiles fail, return to hillshade.",
+        "緩斜面の隣の急傾斜帯を探そう。傾斜図が表示されない場合は陰影図へ戻る。"
+      ],
+      "base": "blank",
+      "overlays": [
+        "slope"
+      ],
+      "center": [
+        121.14,
+        24.93
+      ],
+      "zoom": 11.5
+    },
+    {
+      "title": [
+        "認識桃園台地群",
+        "Meet the Taoyuan terrace group",
+        "桃園台地群を知る"
+      ],
+      "body": [
+        "桃園台地群有多個階面。古石門溪沖積扇經長期地形演變、河道遷移及下切形成今日的地貌。標籤位置僅供教學參考，不是正式邊界。",
+        "The Taoyuan terrace group includes several surfaces. Long-term evolution of an ancestral Shimen River fan, channel migration and incision shaped today's landscape. Labels are approximate, not boundaries.",
+        "桃園台地群には複数の面がある。古石門渓の扇状地の長期変化、河道移動・下刻が現在の地形を形成した。地名位置は概略で境界ではない。"
+      ],
+      "task": [
+        "點選台地名稱查看資料來源。",
+        "Select a landform label to inspect its reference.",
+        "地形名を選び、出典を確認しよう。"
+      ],
+      "base": "EMAP5_OPENDATA",
+      "overlays": [
+        "landform-regions",
+        "landform-surfaces"
+      ],
+      "center": [
+        121.18,
+        24.95
+      ],
+      "zoom": 11,
+      "source": "https://gis.rchss.sinica.edu.tw/mapclub_20260911/"
+    },
+    {
+      "title": [
+        "整理你的發現",
+        "Summarize your findings",
+        "発見をまとめる"
+      ],
+      "body": [
+        "辨識台地需要相對高程、頂面坡度、邊緣地形及形成歷史等證據。單看一種圖層不足以確定地形分區。",
+        "Identifying terraces requires relative elevation, surface slope, margins and geomorphic history. One layer alone cannot establish a boundary.",
+        "台地の識別には相対標高、面の傾斜、縁辺地形、形成史などの証拠が必要。単一の図層では境界を確定できない。"
+      ],
+      "task": [
+        "完成兩道自我檢核，再回到自由探索。",
+        "Complete two self-checks, then explore freely.",
+        "2問の確認問題を終え、自由探索へ。"
+      ],
+      "base": "blank",
+      "overlays": [
+        "elevation",
+        "hillshade",
+        "landform-regions"
+      ],
+      "center": [
+        121.18,
+        24.95
+      ],
+      "zoom": 10.5,
+      "quiz": true
+    }
+  ],
+  "quiz": [
+    {
+      "q": [
+        "海拔100公尺的地區一定是台地嗎？",
+        "Is every place at 100 m elevation a terrace?",
+        "標高100mなら必ず台地か？"
+      ],
+      "options": [
+        [
+          "是",
+          "Yes",
+          "はい"
+        ],
+        [
+          "否",
+          "No",
+          "いいえ"
+        ]
+      ],
+      "correct": 1,
+      "why": [
+        "海拔只是證據之一，還須比較坡度、周圍地形與形成歷史。",
+        "Altitude is only one clue; compare slope, surroundings and history.",
+        "標高は手掛かりの一つ。傾斜、周辺地形、形成史も必要。"
+      ]
+    },
+    {
+      "q": [
+        "要辨認可能的台地階崖，哪種組合較有幫助？",
+        "Which combination helps identify possible terrace scarps?",
+        "段丘崖の候補を見つけるのに役立つ組合せは？"
+      ],
+      "options": [
+        [
+          "高程、坡度與地形陰影",
+          "Elevation, slope and hillshade",
+          "標高・傾斜・陰影"
+        ],
+        [
+          "只看行政界",
+          "Administrative boundaries alone",
+          "行政界のみ"
+        ]
+      ],
+      "correct": 0,
+      "why": [
+        "多種地形證據互相補充，仍需文獻或專業判釋確認。",
+        "Multiple terrain clues complement each other; literature or expert interpretation is still needed.",
+        "複数の地形情報を組み合わせ、文献や専門的判読で確認する。"
+      ]
+    }
+  ],
+  "references": [
+    "https://gis.rchss.sinica.edu.tw/mapclub_20260911/"
+  ]
+}
