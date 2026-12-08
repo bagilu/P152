@@ -7,7 +7,12 @@ const state={base:preset.base,overlays:new Set(preset.overlays)};
 const blankNames=['空白底圖','Blank basemap','白地図'];
 try{
 const sources={},layers=[];
+sources.dem=demSource;
 for(const d of layerCatalog){
+ if(d.kind){
+ const paint=d.kind==='color-relief'?{'color-relief-opacity':d.opacity,'color-relief-color':['interpolate',['linear'],['elevation'],...elevationStops.flat()]}:{'hillshade-exaggeration':d.opacity,'hillshade-illumination-direction':315,'hillshade-illumination-anchor':'map'};
+ layers.push({id:d.id,type:d.kind,source:'dem',layout:{visibility:state.overlays.has(d.id)?'visible':'none'},paint});continue;
+ }
  sources[d.id]={type:'raster',tiles:['https://wmts.nlsc.gov.tw/wmts/'+d.id+'/default/GoogleMapsCompatible/{z}/{y}/{x}'],tileSize:256,maxzoom:d.max,attribution:'© NLSC / 國土測繪中心'};
  layers.push({id:d.id,type:'raster',source:d.id,layout:{visibility:(d.group==='base'?state.base===d.id:state.overlays.has(d.id))?'visible':'none'},paint:{'raster-opacity':1}});
 }
@@ -29,8 +34,15 @@ map.on('load',()=>{
  label.append(cb,document.createTextNode(' '+d.names[li]));div.append(label);
  if(g.id==='base'){cb.onchange=()=>{if(cb.checked)applyBase(d.id)};}
  else{cb.onchange=()=>{if(cb.checked)state.overlays.add(d.id);else state.overlays.delete(d.id);map.setLayoutProperty(d.id,'visibility',cb.checked?'visible':'none')};
- const range=document.createElement('input');range.type='range';range.min=0;range.max=100;range.value=100;range.setAttribute('aria-label',d.names[li]+' '+t(18));range.oninput=()=>map.setPaintProperty(d.id,'raster-opacity',Number(range.value)/100);div.append(range);}
+ const range=document.createElement('input');range.type='range';range.min=0;range.max=100;range.value=Math.round((d.opacity??1)*100);range.setAttribute('aria-label',d.names[li]+' '+(d.kind==='hillshade'?['陰影強度','Shading intensity','陰影の強さ'][li]:t(18)));range.oninput=()=>map.setPaintProperty(d.id,d.kind==='hillshade'?'hillshade-exaggeration':d.kind==='color-relief'?'color-relief-opacity':'raster-opacity',Number(range.value)/100);div.append(range);}
  field.append(div);
+  }if(g.id==='physical'){
+ const legend=document.createElement('div');legend.className='elevation-legend';
+ const heading=document.createElement('strong');heading.textContent=['高程圖例（公尺）','Elevation legend (m)','標高凡例（m）'][li];legend.append(heading);
+ const ramp=document.createElement('div');ramp.className='elevation-ramp';ramp.style.background='linear-gradient(to right,'+elevationStops.map(s=>s[1]).join(',')+')';legend.append(ramp);
+ const keys=document.createElement('div');keys.className='elevation-keys';for(const [m,c] of elevationStops){const k=document.createElement('span');const sw=document.createElement('i');sw.style.background=c;k.append(sw,document.createTextNode(m+' m'));keys.append(k)}legend.append(keys);
+ const note=document.createElement('p');note.className='layer-hint';note.textContent=['色彩代表高程，不代表地形類型；海面與零高程可能同色。陰影滑桿調整強度。圖磚最高 z12，原始資料年份待確認。','Colors represent elevation, not landform types. Sea and zero elevation may share colors. Hillshade slider adjusts intensity. Tiles max z12; DEM vintage unverified.','色は標高を表し、地形分類ではありません。海面と標高0mは同色の場合があります。陰影は強度調整。最大z12、原資料の年次は未確認。'][li];legend.append(note);
+ const source=document.createElement('a');source.href='https://github.com/OsmHackTW/terrain-rgb';source.textContent='MOI 20m / OsmHackTW Terrain-RGB';legend.append(source);details.append(legend);
  }panel.append(details);
  }
  document.querySelector('#reset').onclick=()=>map.easeTo(initial);
