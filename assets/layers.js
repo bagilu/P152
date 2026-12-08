@@ -10,13 +10,22 @@ const layerCatalog=[
 {id:'river',group:'physical',names:['河道範圍','River channel areas','河道範囲'],kind:'hydro',opacity:0.9},
 {id:'tributary',group:'physical',names:['河川支流','Tributary lines','支流'],kind:'hydro',opacity:0.9},
 {id:'CITY',group:'admin',names:['縣市界','County boundaries','県市境界'],max:17},
-{id:'TOWN',group:'admin',names:['鄉鎮市區界','Township boundaries','郷鎮市区境界'],max:17}
+{id:'TOWN',group:'admin',names:['鄉鎮市區界','Township boundaries','郷鎮市区境界'],max:17},
+{"id":"national","names":["高速公路","National freeways","国道高速道路"],"color":"#c94e31","dataset":73232,"point":false,"group":"transport","kind":"transport","opacity":0.95},
+{"id":"express","names":["快速公路","Expressways","快速道路"],"color":"#e58d32","dataset":73232,"point":false,"group":"transport","kind":"transport","opacity":0.95},
+{"id":"provincial","names":["一般省道","Provincial highways","一般省道"],"color":"#b68a26","dataset":73232,"point":false,"group":"transport","kind":"transport","opacity":0.95},
+{"id":"hsr","names":["高鐵","High-speed rail","高速鉄道"],"color":"#8544ad","dataset":73221,"point":false,"group":"transport","kind":"transport","opacity":0.95},
+{"id":"tra","names":["台鐵","Taiwan Railway","台湾鉄道"],"color":"#394550","dataset":73220,"point":false,"group":"transport","kind":"transport","opacity":0.95},
+{"id":"mrt","names":["捷運","Metro","都市鉄道"],"color":"#008b82","dataset":73222,"point":false,"group":"transport","kind":"transport","opacity":0.95},
+{"id":"hsr-stations","names":["高鐵車站","High-speed rail stations","高速鉄道駅"],"color":"#8544ad","dataset":73225,"point":true,"group":"transport","kind":"transport","opacity":0.95},
+{"id":"tra-stations","names":["台鐵車站","Railway stations","台湾鉄道駅"],"color":"#394550","dataset":73226,"point":true,"group":"transport","kind":"transport","opacity":0.95},
+{"id":"mrt-stations","names":["捷運車站","Metro stations","都市鉄道駅"],"color":"#008b82","dataset":73233,"point":true,"group":"transport","kind":"transport","opacity":0.95}
 ];
 const layerGroups=[
 {id:'base',names:['基底地圖','Basemap','ベースマップ'],help:['同時只能選擇一種','Select one only','一つだけ選択'],open:true},
 {id:'physical',names:['自然地理','Physical geography','自然地理'],help:['依高程資料運算；可與其他圖層疊加','Computed from elevation data; can be overlaid','標高データから計算・重ね合わせ可能'],open:true},
 {id:'admin',names:['行政區域','Administrative areas','行政区域'],help:['可以同時勾選','Multiple selections allowed','複数選択可'],open:true},
-{id:'transport',names:['交通路網','Transportation','交通網'],help:['獨立圖層尚未加入','Independent layers pending','独立レイヤーは準備中'],open:false}
+{id:'transport',names:['交通路網','Transportation','交通網'],help:['勾選載入正式圖資；未部署時顯示提示','Check to load official snapshots; missing files are reported','選択して公式データを読み込む。未配備時は通知'],open:true}
 ];
 const lessonPresets={'1':{base:'EMAP5_OPENDATA',overlays:['CITY']}};
 const defaultPreset={base:'EMAP6_OPENDATA',overlays:['CITY']};

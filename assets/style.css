@@ -5,3 +5,5 @@
 .hydro-file{display:block!important;font-size:.8rem;margin:8px 0}.hydro-file input{display:block;max-width:100%;font-size:.75rem}.hydro-download{display:block}.hydro-clear{font-size:.75rem;padding:4px 8px;margin:4px 0}
 
 .hydro-advanced{font-size:.8rem;margin:6px 0;color:#52655e}.hydro-advanced summary{cursor:pointer;font-weight:normal}
+
+.transport-swatch{width:17px;height:4px;border-radius:2px;display:inline-block;margin-left:auto;flex-shrink:0}

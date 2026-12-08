@@ -9,6 +9,11 @@ try{
 const sources={},layers=[];
 sources.dem=demSource;
 for(const d of layerCatalog){
+ if(d.kind==='transport'){
+ sources[d.id]={type:'geojson',data:{type:'FeatureCollection',features:[]},attribution:'NLSC / 內政部國土測繪中心'};
+ layers.push({id:d.id,type:d.point?'circle':'line',source:d.id,layout:{visibility:'none'},paint:d.point?{'circle-color':d.color,'circle-opacity':d.opacity,'circle-radius':['interpolate',['linear'],['zoom'],7,2,14,5],'circle-stroke-color':'#ffffff','circle-stroke-width':1}:{'line-color':d.color,'line-opacity':d.opacity,'line-width':['interpolate',['linear'],['zoom'],6,1,12,2.5,17,4]}});
+ continue;
+ }
  if(d.kind==='hydro'){sources[d.id]={type:'geojson',data:{type:'FeatureCollection',features:[]},attribution:'WRA / 經濟部水利署 (official dataset or local import; see layer status)'};const isBasin=d.id==='basin';const isArea=d.id!=='tributary';layers.push({id:d.id,type:isArea?'fill':'line',source:d.id,layout:{visibility:'none'},paint:isArea?{'fill-color':isBasin?'#62b6b5':'#1679c2','fill-opacity':d.opacity,'fill-outline-color':isBasin?'#247c83':'#1679c2'}:{'line-color':'#1679c2','line-opacity':d.opacity,'line-width':['interpolate',['linear'],['zoom'],6,1,12,2.5,17,4]}});continue;}
  if(d.kind){
  const paint=d.kind==='color-relief'?{'color-relief-opacity':d.opacity,'color-relief-color':['interpolate',['linear'],['elevation'],...elevationStops.flat()]}:{'hillshade-exaggeration':d.opacity,'hillshade-illumination-direction':315,'hillshade-illumination-anchor':'map'};
@@ -36,7 +41,8 @@ map.on('load',()=>{
  if(g.id==='base'){cb.onchange=()=>{if(cb.checked)applyBase(d.id)};}
  else{cb.onchange=()=>{if(cb.checked)state.overlays.add(d.id);else state.overlays.delete(d.id);map.setLayoutProperty(d.id,'visibility',cb.checked?'visible':'none')};
  if(d.kind==='hydro'){mountHydroImport({map,d,div,cb,li,state});}
- const range=document.createElement('input');range.type='range';range.min=0;range.max=100;range.value=Math.round((d.opacity??1)*100);range.setAttribute('aria-label',d.names[li]+' '+(d.kind==='hillshade'?['陰影強度','Shading intensity','陰影の強さ'][li]:t(18)));range.oninput=()=>map.setPaintProperty(d.id,d.kind==='hillshade'?'hillshade-exaggeration':d.kind==='color-relief'?'color-relief-opacity':d.kind==='hydro'?(d.id!=='tributary'?'fill-opacity':'line-opacity'):'raster-opacity',Number(range.value)/100);div.append(range);}
+ if(d.kind==='transport'){mountTransport({map,d,div,cb,li,state});}
+ const range=document.createElement('input');range.type='range';range.min=0;range.max=100;range.value=Math.round((d.opacity??1)*100);range.setAttribute('aria-label',d.names[li]+' '+(d.kind==='hillshade'?['陰影強度','Shading intensity','陰影の強さ'][li]:t(18)));range.oninput=()=>map.setPaintProperty(d.id,d.kind==='hillshade'?'hillshade-exaggeration':d.kind==='color-relief'?'color-relief-opacity':d.kind==='hydro'?(d.id!=='tributary'?'fill-opacity':'line-opacity'):d.kind==='transport'?(d.point?'circle-opacity':'line-opacity'):'raster-opacity',Number(range.value)/100);div.append(range);}
  field.append(div);
   }if(g.id==='physical'){
  const legend=document.createElement('div');legend.className='elevation-legend';
