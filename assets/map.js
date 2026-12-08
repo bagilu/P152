@@ -11,6 +11,11 @@ sources.dem=demSource;
 registerSlopeProtocol();
 for(const d of layerCatalog){
  if(d.kind==='landform')continue;
+ if(d.kind==='boundary'){
+ sources[d.id]={type:'geojson',data:{type:'FeatureCollection',features:[]}};
+ layers.push({id:d.id,type:'fill',source:d.id,layout:{visibility:'none'},paint:{'fill-color':['match',['get','unit'],'fugang','#ac805c','yangmei','#d6a76c','dalun','#e5c57c','zhongli','#a7c48b','taoyuan-surface','#80b9be','#b8a1ce'],'fill-opacity':d.opacity}});
+ layers.push({id:d.id+'-outline',type:'line',source:d.id,layout:{visibility:'none'},paint:{'line-color':'#735d42','line-dasharray':[3,2],'line-width':2}});continue;
+ }
  if(d.kind==='terrain-raster'){
  sources[d.id]=terrainRasterSource(d.id);
  layers.push({id:d.id,type:'raster',source:d.id,layout:{visibility:'none'},paint:{'raster-opacity':d.opacity,'raster-resampling':'nearest'}});
@@ -51,6 +56,7 @@ map.on('load',()=>{
  label.append(cb,document.createTextNode(' '+d.names[li]));div.append(label);
  if(g.id==='base'){cb.onchange=()=>{if(cb.checked)applyBase(d.id)};}
  else if(d.kind==='landform'){mountLandforms({map,d,div,cb,li,state});}
+ else if(d.kind==='boundary'){mountBoundaries({map,d,div,cb,li,state});}
  else{cb.onchange=()=>{if(cb.checked)state.overlays.add(d.id);else state.overlays.delete(d.id);map.setLayoutProperty(d.id,'visibility',cb.checked?'visible':'none')};
  if(d.kind==='terrain-raster')mountTerrainInfo({map,d,div,cb,li});
  if(d.kind==='hydro'){mountHydroImport({map,d,div,cb,li,state});}
