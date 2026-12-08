@@ -12,6 +12,23 @@ function normalizeHydro(data,id){
  if(!features.length||!features.every(x=>valid(x.geometry.coordinates)))throw Error('No valid Taiwan WGS84 geometry');
  return {type:'FeatureCollection',features};
 }
+const hydroCounts={river:13262,tributary:2015,basin:143};
+async function loadHydroSnapshot(id){
+ const url='data/hydro/'+id+'.geojson.gz';
+ const r=await fetch(url,{signal:AbortSignal.timeout(120000)});
+ if(!r.ok)throw Error('snapshot unavailable');
+ // GitHub Pages serves .gz as a file; tolerate servers that decompress it.
+ const bytes=await r.arrayBuffer(), view=new Uint8Array(bytes);
+ let raw;
+ if(view[0]===31&&view[1]===139){
+ if(typeof DecompressionStream!=='function')throw Error('Gzip decoding is not supported');
+ const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+ raw=await new Response(stream).json();
+ }else{raw=JSON.parse(new TextDecoder().decode(bytes));}
+ const fc=normalizeHydro(raw,id);
+ if(fc.features.length!==hydroCounts[id])throw Error('Snapshot feature count mismatch');
+ return fc;
+}
 async function parseHydroZip(bytes){const mod=await import('https://cdn.jsdelivr.net/npm/shpjs@6.1.0/+esm');return mod.default(bytes)}
 function mountHydroImport({map,d,div,cb,li,state}){
  const tr=a=>a[li],meta=hydroMeta[d.id];let loaded=false,busy=false;
@@ -27,7 +44,7 @@ function mountHydroImport({map,d,div,cb,li,state}){
  function finish(){busy=false;cb.disabled=false;input.disabled=false;clear.disabled=false;}
  cb.onchange=async()=>{if(busy)return;if(!cb.checked){visible(false);return;}if(loaded){visible(true);return;}start();msg.textContent=tr(['正在取得圖資…','Loading data…','データ取得中…']);try{
  let data,source;
- try{const r=await fetch('data/hydro/'+d.id+'.geojson',{signal:AbortSignal.timeout(15000)});if(!r.ok)throw Error('snapshot unavailable');data=normalizeHydro(await r.json(),d.id);source=tr(['水利署資料快照','WRA data snapshot','水利署データスナップショット']);}
+ try{data=await loadHydroSnapshot(d.id);source=tr(['水利署資料快照','WRA data snapshot','水利署データスナップショット']);}
  catch{const r=await fetch(hydroDownload(meta),{signal:AbortSignal.timeout(30000)});if(!r.ok)throw Error('WRA HTTP '+r.status);const bytes=await r.arrayBuffer();if(bytes.byteLength>80*1024*1024)throw Error('80 MB limit');data=await parseHydroZip(bytes);source=tr(['水利署即時下載','WRA direct download','水利署直接取得']);}
  install(data,source);
  }catch(e){visible(false);msg.textContent=tr(['圖資暫時無法取得；可重新勾選重試。','Data unavailable; check again to retry.','取得できません。再選択して再試行。']);}finally{finish();}};
