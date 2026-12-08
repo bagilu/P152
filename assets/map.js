@@ -23,6 +23,10 @@ for(const d of layerCatalog){
  layers.push({id:d.id,type:'raster',source:d.id,layout:{visibility:(d.group==='base'?state.base===d.id:state.overlays.has(d.id))?'visible':'none'},paint:{'raster-opacity':1}});
 }
 const map=new maplibregl.Map({container:'map',style:{version:8,sources,layers:[{id:'bg',type:'background',paint:{'background-color':'#f4f4ef'}},...layers]},...initial,minZoom:5,maxZoom:17});
+// Resize the existing map, preserving camera and layer state.
+const resizeMap=()=>requestAnimationFrame(()=>map.resize());
+window.addEventListener('p152:workspace-resize',resizeMap);
+if(typeof ResizeObserver==='function'){const observer=new ResizeObserver(resizeMap);observer.observe(document.querySelector('#map'));}
 map.addControl(new maplibregl.NavigationControl());map.addControl(new maplibregl.ScaleControl({unit:'metric'}));
 map.on('error',()=>{status.textContent=t(29)});
 map.on('load',()=>{
