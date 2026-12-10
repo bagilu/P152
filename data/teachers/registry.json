@@ -22,6 +22,16 @@
       ],
       "href": "explore.html?lesson=2",
       "reviewStatus": "draft"
+    },
+    {
+      "id": "3",
+      "title": [
+        "桃園台地是如何形成的？",
+        "How did the Taoyuan terraces form?",
+        "桃園台地はどう形成されたか？"
+      ],
+      "href": "explore.html?lesson=3",
+      "reviewStatus": "draft"
     }
   ]
 }

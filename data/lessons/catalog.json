@@ -60,7 +60,10 @@
             "Deposition, erosion and river incision.",
             "堆積・侵食・河川の下刻。"
           ],
-          "status": "planned"
+          "status": "draft",
+          "file": "terrace-evolution.json",
+          "steps": 6,
+          "quiz": 3
         },
         {
           "id": "4",

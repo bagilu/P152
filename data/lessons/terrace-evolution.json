@@ -1,0 +1,288 @@
+{
+  "id": "3",
+  "seriesId": "taoyuan",
+  "reviewStatus": "draft",
+  "title": [
+    "桃園台地是如何形成的？",
+    "How did the Taoyuan terraces form?",
+    "桃園台地はどう形成されたか？"
+  ],
+  "objectives": [
+    [
+      "解釋沖積扇堆積、河道遷移與下切如何留下舊地形面。",
+      "Explain how fan deposition, channel migration and incision preserve former surfaces.",
+      "扇状地の堆積・流路移動・下刻が旧地形面を残す仕組みを説明する。"
+    ],
+    [
+      "區分概念模型、現代地圖證據及需要定年或地質調查的推論。",
+      "Distinguish conceptual models, modern map evidence and claims requiring dating or geological surveys.",
+      "概念モデル・現代地図の証拠・年代測定や地質調査が必要な推論を区別する。"
+    ]
+  ],
+  "steps": [
+    {
+      "phase": "question",
+      "title": [
+        "為什麼平坦地面會高於河流？",
+        "Why is a flat surface above the river?",
+        "平坦面はなぜ河川より高いのか？"
+      ],
+      "body": [
+        "現今的桃園台地群保存了古石門溪（今大漢溪前身）沖積扇的地形演育歷史。地面曾經是河流堆積的場所，後來可能不再是活躍河床。",
+        "The Taoyuan terraces preserve the history of a fan built by the ancestral Shimen River, predecessor of today's Dahan River. Former depositional surfaces may cease to be active riverbeds.",
+        "桃園台地群には現大漢渓の前身である古石門渓の扇状地の発達史が残る。かつての堆積面は現河床ではなくなることがある。"
+      ],
+      "task": [
+        "找到石門水庫附近山地出口及西北側平緩地區，猜想沉積物可能如何搬運。",
+        "Find the mountain outlet near Shimen Reservoir and gentler ground to the northwest; predict sediment transport.",
+        "石門ダム付近の山地出口と北西側の平坦部を探し、堆積物の運搬を予想しよう。"
+      ],
+      "center": [
+        121.22,
+        24.89
+      ],
+      "zoom": 10,
+      "base": "EMAP5_OPENDATA",
+      "overlays": [
+        "hillshade"
+      ],
+      "source": "https://gis.rchss.sinica.edu.tw/mapclub_20260911/"
+    },
+    {
+      "phase": "observation",
+      "title": [
+        "沖積扇如何形成？",
+        "How does an alluvial fan form?",
+        "扇状地はどう形成されるか？"
+      ],
+      "body": [
+        "河流離開山地峽谷時，坡度、流況與輸砂能力可能改變，砂礫逐漸堆積並形成扇狀地形。這是長期多次河流作用的結果。",
+        "At a mountain outlet, changes in gradient, flow and sediment transport capacity may allow gravel and sand to accumulate into a fan over repeated events.",
+        "山地出口で勾配・流況・土砂運搬能力が変わり、砂礫が繰り返し堆積して扇状地が発達する。"
+      ],
+      "task": [
+        "操作演育模型的第一階段；再以高程圖觀察石門附近與西北側的地形。",
+        "Inspect stage 1 of the model, then compare elevations near Shimen and to the northwest.",
+        "モデル第1段階を見て、石門付近と北西側の標高を比較する。"
+      ],
+      "center": [
+        121.2,
+        24.91
+      ],
+      "zoom": 10,
+      "base": "blank",
+      "overlays": [
+        "elevation",
+        "hillshade"
+      ],
+      "source": "https://gis.rchss.sinica.edu.tw/mapclub_20260911/",
+      "evolutionStage": 0
+    },
+    {
+      "phase": "comparison",
+      "title": [
+        "河道遷移留下不同地表",
+        "Channel migration leaves different surfaces",
+        "流路移動が異なる地形面を残す"
+      ],
+      "body": [
+        "研究指出古大漢溪流路在區域尺度上曾由南向北遷移。不同時期的堆積、侵蝕與河道棄置，使部分舊地表得以保存；模型中的線條不代表實際古河道。",
+        "Research describes regional migration of the ancestral Dahan River from south toward north. Deposition, erosion and abandonment preserved some former surfaces. Model lines are not mapped paleochannels.",
+        "研究では古大漢渓の地域的な南から北への流路移動が示される。堆積・侵食・流路の放棄で旧地形面が残る。モデルの線は実際の古流路ではない。"
+      ],
+      "task": [
+        "比較模型第一、第二階段，並在現代地圖找出五個主要階面名稱。",
+        "Compare model stages 1 and 2, then locate the five principal surface labels on today's map.",
+        "モデル第1・2段階を比較し、現代地図で主な5つの面を探す。"
+      ],
+      "center": [
+        121.14,
+        24.95
+      ],
+      "zoom": 10.5,
+      "base": "blank",
+      "overlays": [
+        "elevation",
+        "landform-surfaces"
+      ],
+      "source": "https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id%3D%22091NTU00138027%22.&searchmode=basic",
+      "evolutionStage": 1
+    },
+    {
+      "phase": "comparison",
+      "title": [
+        "河流下切與地形階崖",
+        "Incision and scarps",
+        "河川の下刻と崖"
+      ],
+      "body": [
+        "當河流向下侵蝕，部分舊河川地表可能保留在較高處。構造抬升、侵蝕基準面改變及其他因素均可能影響下切，不能由單一剖面確定成因。",
+        "Incision can leave former river surfaces above the active channel. Uplift, base-level change and other factors may influence incision; a single profile cannot establish the cause.",
+        "河川の下刻で旧地表が現河床より高く残ることがある。隆起・侵食基準面の変化などが影響し、単一断面では成因を確定できない。"
+      ],
+      "task": [
+        "比較模型第二、第三階段；使用剖面工具找出可能的高低階面與陡坡。DEM失效時改用等高線。",
+        "Compare model stages 2 and 3; use profiles to locate possible high and low surfaces and steep slopes. Use contours if DEM is unavailable.",
+        "モデル第2・3段階を比較し、断面で高低の地形面と急斜面を探す。DEM欠測時は等高線を使う。"
+      ],
+      "center": [
+        121.18,
+        24.96
+      ],
+      "zoom": 11,
+      "base": "EMAP5_OPENDATA",
+      "overlays": [
+        "hillshade",
+        "landform-surfaces"
+      ],
+      "source": "https://news.tycg.gov.tw/News_Content.aspx?n=5016&s=343396",
+      "evolutionStage": 2,
+      "profileTask": true
+    },
+    {
+      "phase": "explanation",
+      "title": [
+        "今日地貌是多種作用的結果",
+        "Today's terrain reflects multiple processes",
+        "現在の地形は複数作用の結果"
+      ],
+      "body": [
+        "桃園台地的地形階面除保存古河流作用，也受到後期構造變形影響。四階段模型只示意部分可能機制，並不是五個階面的實際年代順序或精確地質重建。",
+        "Taoyuan surfaces record ancestral river activity and later tectonic deformation. The four-stage model illustrates selected mechanisms, not actual dates for the five surfaces or a precise reconstruction.",
+        "桃園の地形面は古河川作用と後の構造変形を記録する。4段階モデルは一部の機構の概念図であり、5面の年代や精密な復元ではない。"
+      ],
+      "task": [
+        "將模型與現代高程圖比較，列出一項觀察及一項需地質證據支持的推論。",
+        "Compare the model with modern elevation and state one observation and one inference requiring geological evidence.",
+        "モデルと現代標高図を比較し、観察と地質証拠が必要な推論を一つずつ挙げる。"
+      ],
+      "center": [
+        121.15,
+        24.95
+      ],
+      "zoom": 10.5,
+      "base": "blank",
+      "overlays": [
+        "elevation",
+        "hillshade",
+        "landform-surfaces"
+      ],
+      "source": "https://www.tem.tw/TEM2020/Seismogenic_fault/03Yangme_fault/2017_03Yangmei.docx.html",
+      "evolutionStage": 3
+    },
+    {
+      "phase": "verification",
+      "title": [
+        "從模型回到證據",
+        "Return from model to evidence",
+        "モデルから証拠へ"
+      ],
+      "body": [
+        "地形模型能幫助解釋機制，但古河道、年代與構造活動仍需地層、沉積物、定年及構造調查等證據。",
+        "Models explain mechanisms, while ancient channels, ages and tectonics require stratigraphy, sediment, dating and structural evidence.",
+        "モデルは機構の理解を助けるが、古流路・年代・構造活動には地層・堆積物・年代測定・構造調査の証拠が必要。"
+      ],
+      "task": [
+        "完成三題檢核，回顧四階段模型。",
+        "Complete three checks and review the four model stages.",
+        "3問の確認問題に答え、4段階モデルを振り返る。"
+      ],
+      "center": [
+        121.16,
+        24.95
+      ],
+      "zoom": 10.5,
+      "base": "blank",
+      "overlays": [
+        "elevation",
+        "hillshade"
+      ],
+      "source": "https://gis.rchss.sinica.edu.tw/mapclub_20260911/",
+      "quiz": true,
+      "evolutionStage": 3
+    }
+  ],
+  "quiz": [
+    {
+      "q": [
+        "沖積扇主要反映哪一種地形作用？",
+        "Which process principally builds an alluvial fan?",
+        "扇状地を主に形成する作用は？"
+      ],
+      "options": [
+        [
+          "河流搬運與堆積",
+          "River transport and deposition",
+          "河川の運搬と堆積"
+        ],
+        [
+          "行政區界改變",
+          "Changing administrative boundaries",
+          "行政界の変更"
+        ]
+      ],
+      "correct": 0,
+      "why": [
+        "砂礫堆積可逐漸形成扇狀地表。",
+        "Sediment accumulation can form a fan-shaped surface.",
+        "砂礫の堆積で扇状の地表が形成される。"
+      ]
+    },
+    {
+      "q": [
+        "河流下切後，舊地表可能如何？",
+        "What may happen to former surfaces after incision?",
+        "下刻後、旧地表はどうなることがあるか？"
+      ],
+      "options": [
+        [
+          "一定完全消失",
+          "Always disappear completely",
+          "必ず完全に消える"
+        ],
+        [
+          "部分保留於現河床上方",
+          "Remain partly above the active riverbed",
+          "現河床より高い位置に一部残る"
+        ]
+      ],
+      "correct": 1,
+      "why": [
+        "舊地表可保留為階狀地形，但也可能被侵蝕。",
+        "Former surfaces may remain as terraces or be eroded.",
+        "旧地表は段丘として残る場合も侵食される場合もある。"
+      ]
+    },
+    {
+      "q": [
+        "模型中的四階段是否等於實際年代與河道位置？",
+        "Do the four model stages specify actual dates and channel locations?",
+        "4段階モデルは実際の年代と流路を示すか？"
+      ],
+      "options": [
+        [
+          "是",
+          "Yes",
+          "はい"
+        ],
+        [
+          "否，僅為概念示意",
+          "No, they illustrate concepts",
+          "いいえ、概念図にすぎない"
+        ]
+      ],
+      "correct": 1,
+      "why": [
+        "精確重建需要獨立地質與定年證據。",
+        "Precise reconstruction requires independent geological and dating evidence.",
+        "精密な復元には独立した地質・年代証拠が必要。"
+      ]
+    }
+  ],
+  "references": [
+    "https://gis.rchss.sinica.edu.tw/mapclub_20260911/",
+    "https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id%3D%22091NTU00138027%22.&searchmode=basic",
+    "https://news.tycg.gov.tw/News_Content.aspx?n=5016&s=343396",
+    "https://www.tem.tw/TEM2020/Seismogenic_fault/03Yangme_fault/2017_03Yangmei.docx.html"
+  ]
+}
