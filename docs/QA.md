@@ -48,3 +48,5 @@ V0.009.4: test both interchange toggles, symbols, labels, source year, route and
 V0.010: validate catalog links, planned course unavailable, phase and task progress, back/next, quiz and language switching, existing free exploration unchanged. Review course accuracy and external layers before publication. Browser validation pending.
 
 V0.011: check 50 m–50 km limits, endpoint and distance math, tile pixel addressing, missing data, cancellation, mobile panel overlap, lesson integration and free exploration regression. Source repository and z12 configuration confirmed; live tiles and browser rendering not verified. No SDS pass claim.
+
+V0.011.1: verify cursor/chart/map alignment at A and B, responsive SVG scaling, touch and keyboard range, gap samples, near-line map selection, clear/new/close, stale async results, and lesson interaction. Static integration checks only; live DEM and browser tests remain pending.
