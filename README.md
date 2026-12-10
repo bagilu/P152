@@ -32,3 +32,5 @@ V0.008：教師清冊、課程索引及多對多角色關聯，教師目錄與�
 V0.009：整合修正版，課程切換時等待忙碌圖層回復後協調至最新步驟、關閉隱藏標籤的資訊窗、教材收合隱藏署名、語言儲存失敗仍可操作。新增 docs/ReleaseGate.md 與獨立 P101 唯讀驗證 SQL。正式圖資與瀏覽器驗收尚未完成，不標示 V0.1 正式版。
 
 V0.009.1：首頁改採日式清雅與地理圖鑑融合設計，完整橫幅顯示經負責人確認的 AI 概念插畫，三語註明非測繪圖。原始圖轉成 JPG（1672×941），請上傳 assets/hero-atlas.jpg；未上傳時回退原 hero.jpg。此次提交僅程式，未傳送二進位圖檔。地圖工作區及功能不變。
+
+V0.009.2: approved green national, red express, blue provincial roads; white casings with synced visibility/opacity and zoom-dependent width. Validated 58,339 source road features and prepared three WGS84 gzip snapshots; actual binary upload pending. Other transport styles remain pending implementation. Browser test pending.

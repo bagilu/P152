@@ -13,3 +13,5 @@ All files must be validated nonempty WGS84 GeoJSON FeatureCollections, gzip-comp
 - mrt-stations.geojson.gz — 捷運車站 — Point/MultiPoint — https://data.gov.tw/dataset/73233
 
 Road categories must be separated after confirming official field definitions. Check operational status for rail and metro, and distinguish any planned lines. Government Open Data License v1.0; record dataset-specific terms. No snapshot files deployed yet.
+
+V0.009.2 prepared snapshots from ROAD_國省道(含快速公路)_1151110.zip: national HU/HW 6024, express 1E 3031, provincial 1U/1W 49284. All source geometries valid, nonempty; transformed from source PRJ to WGS84, rounded to 6 decimals. Includes source classes and route numbers. Upload all three .geojson.gz files and manifest.json from P152_road_snapshots.zip to this directory. National includes associated features and ramps, not exclusively mainline. Classification uses source ROADCLASS1 and observed ROADNUM; no claim of operational status. No binary upload in this commit.
