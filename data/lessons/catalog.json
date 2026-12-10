@@ -77,7 +77,10 @@
             "Terrain, water resources and life.",
             "地形・水資源・暮らし。"
           ],
-          "status": "planned"
+          "status": "draft",
+          "file": "ponds.json",
+          "steps": 6,
+          "quiz": 3
         },
         {
           "id": "5",

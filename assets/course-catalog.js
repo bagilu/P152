@@ -1,7 +1,7 @@
 // Shared public lesson catalog; no account, no persistent learning records.
 const coursePhases={question:['提問','Question','問い'],observation:['觀察','Observation','観察'],comparison:['比較','Comparison','比較'],explanation:['解釋','Explanation','説明'],verification:['驗證','Verification','検証']};
 let p152Catalog;
-function getCourseCatalog(){if(!p152Catalog)p152Catalog=fetch('data/lessons/catalog.json?v=0.013').then(r=>{if(!r.ok)throw Error('Catalog unavailable');return r.json()}).then(c=>{if(!Array.isArray(c.series))throw Error('Invalid catalog');return c.series;}).catch(e=>{p152Catalog=null;throw e});return p152Catalog;}
+function getCourseCatalog(){if(!p152Catalog)p152Catalog=fetch('data/lessons/catalog.json?v=0.014').then(r=>{if(!r.ok)throw Error('Catalog unavailable');return r.json()}).then(c=>{if(!Array.isArray(c.series))throw Error('Invalid catalog');return c.series;}).catch(e=>{p152Catalog=null;throw e});return p152Catalog;}
 async function getCourseEntry(id){const series=await getCourseCatalog();for(const s of series){const course=s.courses.find(c=>c.id===id);if(course)return {series:s,entry:course};}return null;}
 function courseUrl(id){return 'explore.html?lesson='+encodeURIComponent(id)+'&lang='+encodeURIComponent(language);}
 async function mountCourseCatalog(root){const li=['zh-Hant','en','ja'].indexOf(language),tr=a=>a[li],node=(tag,txt,cls)=>{const e=document.createElement(tag);if(txt)e.textContent=txt;if(cls)e.className=cls;return e;};

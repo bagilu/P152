@@ -1,0 +1,272 @@
+{
+  "id": "4",
+  "seriesId": "taoyuan",
+  "reviewStatus": "draft",
+  "title": [
+    "為什麼桃園有這麼多埤塘？",
+    "Why does Taoyuan have so many ponds?",
+    "桃園にため池が多いのはなぜ？"
+  ],
+  "objectives": [
+    [
+      "由地形與水源條件解釋埤塘蓄水的需求。",
+      "Explain pond storage needs from terrain and water availability.",
+      "地形と水源条件からため池の必要性を説明する。"
+    ],
+    [
+      "比較分散蓄水與連通灌溉，區分影像觀察和功能推論。",
+      "Compare isolated storage with connected irrigation; distinguish image observations from inferred functions.",
+      "分散貯水と連結灌漑を比較し、画像観察と機能の推論を区別する。"
+    ]
+  ],
+  "steps": [
+    {
+      "phase": "question",
+      "title": [
+        "農田旁的水面是什麼？",
+        "What are the water surfaces beside fields?",
+        "農地のそばの水面は何か？"
+      ],
+      "body": [
+        "桃園台地的埤塘是具有代表性的人文地景，許多為農業蓄水而建。並非每個影像中的水面都是埤塘，也不能僅憑外形判定用途。",
+        "Ponds are a characteristic cultural landscape of Taoyuan; many were built for agricultural storage. Not every water surface is an irrigation pond, and shape alone cannot establish use.",
+        "桃園台地のため池は代表的な文化景観で、多くは農業用貯水のために造られた。画像上の水面がすべてため池とは限らず、形だけでは用途を確定できない。"
+      ],
+      "task": [
+        "在新屋、觀音一帶正射影像尋找三處可能的埤塘，觀察與農田的位置關係。若影像未載入，改用通用電子地圖。",
+        "Find three candidate ponds near Xinwu and Guanyin in the orthophoto and examine their relation to fields. Use the general map if imagery fails.",
+        "新屋・観音付近の正射画像でため池候補を3か所探し、農地との位置関係を観察する。画像が表示されない場合は一般地図を使う。"
+      ],
+      "center": [
+        121.1,
+        24.99
+      ],
+      "zoom": 12,
+      "base": "PHOTO2",
+      "overlays": [],
+      "source": "https://www.ia.gov.tw/zh-TW/about/officeContent?a=93&id=25"
+    },
+    {
+      "phase": "observation",
+      "title": [
+        "雨多不等於水源穩定",
+        "Rainfall does not guarantee reliable water",
+        "雨が多くても水源は安定しない"
+      ],
+      "body": [
+        "桃園台地河流短促，早期可利用水源有限，雨量季節分布不均。農田需要在適當時間取得灌溉水，因此居民利用埤塘收集雨水與逕流。",
+        "Short rivers, limited accessible water and uneven seasonal rainfall historically constrained irrigation. Ponds store rainfall and runoff for later use.",
+        "短い河川、限られた利用可能水源、季節的な降雨偏在が灌漑を制約した。ため池に雨水・流出水を蓄え、後で利用する。"
+      ],
+      "task": [
+        "觀察高程色階及等高線，思考為何低處河流不一定能直接供應較高農地。操作豐水與枯水模型。",
+        "Compare elevation and contours; consider why lower streams cannot necessarily supply higher fields directly. Explore wet and dry scenarios.",
+        "標高・等高線を比較し、低い河川から高い農地へ直接給水できるとは限らない理由を考える。豊水・渇水モデルを操作する。"
+      ],
+      "center": [
+        121.15,
+        24.96
+      ],
+      "zoom": 10.5,
+      "base": "EMAP5_OPENDATA",
+      "overlays": [
+        "elevation"
+      ],
+      "source": "https://www.ia.gov.tw/zh-TW/media/StoryContent?a=109&id=441&listid=109&p=1",
+      "irrigationModel": true
+    },
+    {
+      "phase": "comparison",
+      "title": [
+        "地勢與重力灌溉",
+        "Terrain and gravity irrigation",
+        "地勢と重力灌漑"
+      ],
+      "body": [
+        "農田水利署指出，石門附近向西北緩傾的地勢有利於上游蓄水、下游灌溉及餘水再利用。實際水流仍取決於渠道、水門、工程設計及管理。",
+        "The regional slope toward the northwest supports storage upstream, irrigation downstream and water reuse. Actual flows depend on channels, gates, engineering and management.",
+        "北西へ緩く傾く地勢は上流貯水・下流灌漑・余水再利用に有利である。実際の流れは水路・水門・設計・管理による。"
+      ],
+      "task": [
+        "選擇一條由內陸向沿海的剖面，觀察整體高低差；不能用剖面認定實際水圳流向。DEM失效時使用等高線。",
+        "Draw an inland-to-coast profile to examine regional relief; do not infer actual canal routes from it. Use contours if DEM fails.",
+        "内陸から海岸への断面で地域の高低差を観察する。断面だけで実際の水路方向を断定しない。DEM欠測時は等高線を使う。"
+      ],
+      "center": [
+        121.13,
+        24.99
+      ],
+      "zoom": 10.5,
+      "base": "EMAP5_OPENDATA",
+      "overlays": [
+        "hillshade"
+      ],
+      "source": "https://www.ia.gov.tw/zh-TW/media/StoryContent?a=109&id=479&listid=109&p=1",
+      "profileTask": true
+    },
+    {
+      "phase": "comparison",
+      "title": [
+        "從單獨埤塘到灌溉網絡",
+        "From isolated ponds to irrigation networks",
+        "個別ため池から灌漑網へ"
+      ],
+      "body": [
+        "早期埤塘各自蓄水，彼此調配能力有限。桃園大圳、石門水庫及連絡水路逐步整合蓄水與供水系統，埤塘可作為水源與農田之間的調蓄設施。",
+        "Early ponds had limited coordination. The Taoyuan Canal, Shimen Reservoir and connecting waterways integrated storage and supply; ponds buffer water delivery to fields.",
+        "初期のため池は個別に貯水し、相互調整は限られた。桃園大圳・石門ダム・連絡水路によって貯水と供給が統合され、ため池は調整施設となる。"
+      ],
+      "task": [
+        "在模型中切換分散與連通兩種情境，再切換豐水、枯水，觀察補給與調配的差異。",
+        "Switch between isolated and connected ponds, and between wet and dry conditions; compare supply and coordination.",
+        "分散・連結と豊水・渇水を切り替え、補給と調整の違いを比較する。"
+      ],
+      "center": [
+        121.2,
+        24.89
+      ],
+      "zoom": 11,
+      "base": "EMAP6_OPENDATA",
+      "overlays": [],
+      "source": "https://www.ia.gov.tw/zh-TW/media/StoryContent?a=109&id=479&listid=109&p=1",
+      "irrigationModel": true
+    },
+    {
+      "phase": "explanation",
+      "title": [
+        "埤塘不只有灌溉功能",
+        "Ponds beyond irrigation",
+        "灌漑以外のため池機能"
+      ],
+      "body": [
+        "埤塘也可能具有養殖、生態、休憩及文化保存功能；部分經改造後提供其他水管理功能。八德生態埤塘是人工濕地與環境教育案例，並不代表所有埤塘現況。",
+        "Ponds may also support aquaculture, ecology, recreation and cultural heritage; some are adapted for other water management purposes. Bade's ecological pond is a constructed wetland and education example, not representative of all ponds.",
+        "ため池には養殖・生態・休憩・文化保存などの機能もあり、一部は水管理に転用される。八徳の生態ため池は人工湿地・環境教育の事例で、全池を代表しない。"
+      ],
+      "task": [
+        "比較八德與新屋的正射影像，列出一項可見的土地利用差異及一項需查證的埤塘功能。",
+        "Compare imagery in Bade and Xinwu; state one visible land-use difference and one pond function requiring verification.",
+        "八徳と新屋の正射画像を比較し、見える土地利用の違いと確認が必要な機能を一つずつ挙げる。"
+      ],
+      "center": [
+        121.29,
+        24.94
+      ],
+      "zoom": 12,
+      "base": "PHOTO2",
+      "overlays": [],
+      "source": "https://pwb.tycg.gov.tw/News_Content.aspx?n=5035&s=799864"
+    },
+    {
+      "phase": "verification",
+      "title": [
+        "從自然條件到人類調適",
+        "From environment to human adaptation",
+        "自然条件から人間の適応へ"
+      ],
+      "body": [
+        "埤塘反映自然條件、農業需求、工程技術與管理的互動。地圖可提供地景證據，歷史及功能仍須查閱資料；本課不提供完整埤塘清冊。",
+        "Ponds reflect interactions among environment, farming, engineering and management. Maps provide landscape evidence; history and functions need documentary verification. This lesson is not a complete pond inventory.",
+        "ため池は自然・農業・技術・管理の相互作用を示す。地図は景観の証拠であり、歴史・機能は資料確認が必要。本課は全池台帳ではない。"
+      ],
+      "task": [
+        "完成三題檢核，並用自己的話解釋桃園為何形成埤塘地景。",
+        "Complete three checks and explain why Taoyuan developed its pond landscape.",
+        "3問に答え、桃園のため池景観が形成された理由を説明する。"
+      ],
+      "center": [
+        121.14,
+        24.98
+      ],
+      "zoom": 10.5,
+      "base": "PHOTO2",
+      "overlays": [],
+      "source": "https://www.ia.gov.tw/zh-TW/about/officeContent?a=93&id=25",
+      "quiz": true
+    }
+  ],
+  "quiz": [
+    {
+      "q": [
+        "為何降雨量大仍可能需要埤塘？",
+        "Why might ponds be needed despite high rainfall?",
+        "降雨が多くてもため池が必要な理由は？"
+      ],
+      "options": [
+        [
+          "供水時間與農業需求不一定一致",
+          "Water availability and crop demand may not coincide",
+          "水の供給時期と農業需要が一致しないことがある"
+        ],
+        [
+          "降雨必然全年均勻",
+          "Rainfall is necessarily uniform year-round",
+          "降雨は必ず年中均等"
+        ]
+      ],
+      "correct": 0,
+      "why": [
+        "蓄水可將部分豐水期水源留至需要時使用。",
+        "Storage can retain some wet-period water for later use.",
+        "豊水期の水を必要時まで蓄えることができる。"
+      ]
+    },
+    {
+      "q": [
+        "連通水圳與埤塘的主要優點？",
+        "What is a key benefit of connected canals and ponds?",
+        "水路とため池を連結する主な利点は？"
+      ],
+      "options": [
+        [
+          "使降雨增加",
+          "Increase rainfall",
+          "降雨を増やす"
+        ],
+        [
+          "改善蓄水與供水的調配",
+          "Improve storage and supply coordination",
+          "貯水と給水の調整を改善する"
+        ]
+      ],
+      "correct": 1,
+      "why": [
+        "連通可增加調配機會，但不能保證永遠不缺水。",
+        "Connections improve coordination but cannot guarantee unlimited water.",
+        "連結は調整を改善するが、水不足がなくなる保証はない。"
+      ]
+    },
+    {
+      "q": [
+        "只看正射影像，能否確定某個埤塘目前用於灌溉？",
+        "Can imagery alone prove a pond currently serves irrigation?",
+        "正射画像だけで現在の灌漑用途を確定できるか？"
+      ],
+      "options": [
+        [
+          "能",
+          "Yes",
+          "はい"
+        ],
+        [
+          "不能，仍須管理或現地資料",
+          "No; management or field evidence is needed",
+          "いいえ、管理資料や現地証拠が必要"
+        ]
+      ],
+      "correct": 1,
+      "why": [
+        "影像能顯示形狀及位置，不能單獨證明功能。",
+        "Imagery shows shape and location, not function by itself.",
+        "画像は形状・位置を示すが、機能を単独で証明できない。"
+      ]
+    }
+  ],
+  "references": [
+    "https://www.ia.gov.tw/zh-TW/about/officeContent?a=93&id=25",
+    "https://www.ia.gov.tw/zh-TW/media/StoryContent?a=109&id=479&listid=109&p=1",
+    "https://www.ia.gov.tw/zh-TW/media/StoryContent?a=109&id=441&listid=109&p=1",
+    "https://www.bade.tycg.gov.tw/cp.aspx?n=6455",
+    "https://pwb.tycg.gov.tw/News_Content.aspx?n=5035&s=799864"
+  ]
+}

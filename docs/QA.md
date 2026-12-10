@@ -56,3 +56,5 @@ V0.011.2: verify three profiles with unequal lengths, shared axes, delete/reuse 
 V0.012: lesson 2 catalog links, six phases/tasks, three quiz answers, trilingual arrays, existing layer IDs, profile task, teacher registry association, lesson 1 regression. Source-supported draft; DEM and browser behavior, expert review and SDS audit pending.
 
 V0.013: check lesson 3 entry, trilingual steps/quiz, stage slider/buttons, model removal on navigation, profile task, source links, lesson 1–2 regression. No timed autoplay; manual frame control. Static data checks performed; browser and source interpretation review pending.
+
+V0.014: check lesson 4 catalog/registry, trilingual fields, orthophoto fallbacks, four model states, controls and accessible labels, profile task, source links and prior lessons. Static schema checks only; live browser, imagery and SDS audit pending.

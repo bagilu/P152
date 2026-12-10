@@ -32,6 +32,16 @@
       ],
       "href": "explore.html?lesson=3",
       "reviewStatus": "draft"
+    },
+    {
+      "id": "4",
+      "title": [
+        "為什麼桃園有這麼多埤塘？",
+        "Why does Taoyuan have so many ponds?",
+        "桃園にため池が多いのはなぜ？"
+      ],
+      "href": "explore.html?lesson=4",
+      "reviewStatus": "draft"
     }
   ]
 }
