@@ -5,7 +5,9 @@ function validateTransport(fc,point){
  if(fc?.type!=='FeatureCollection'||!Array.isArray(fc.features)||!fc.features.length||!fc.features.every(x=>x.type==='Feature'&&types.includes(x.geometry?.type)&&coords(x.geometry.coordinates)))throw Error('Invalid or empty Taiwan WGS84 dataset');
  return fc;
 }
-async function transportSnapshot(id,point){
+const transportPending=new Map();
+function transportSnapshot(id,point){if(!transportPending.has(id)){transportPending.set(id,readTransportSnapshot(id,point).catch(e=>{transportPending.delete(id);throw e;}));}return transportPending.get(id);}
+async function readTransportSnapshot(id,point){
  const r=await fetch('data/transport/'+id+'.geojson.gz',{signal:AbortSignal.timeout(90000)});
  if(!r.ok)throw Error('Snapshot not deployed');
  const bytes=await r.arrayBuffer(),v=new Uint8Array(bytes);

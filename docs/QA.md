@@ -40,3 +40,5 @@ V0.009 repository inventory checked. Code-level fixes only; browser regression p
 V0.009.1：首頁版面及三語概念插畫註記已修改；高解析度 JPG 待上傳、瀏覽器及手機視覺待驗收。
 
 V0.009.2: source geometries all valid and nonempty, transformed coordinates passed Taiwan bounds; output rounded to six decimals. 6024 national, 3031 express, 49284 provincial. Binary files not deployed by this commit. Test casing visibility, opacity, popup and mobile performance after upload.
+
+V0.009.3: verify road number normalization against uploaded snapshot, shield visibility independent of road, zoom 8–17 collision behavior, mobile and missing-data retry. No browser verification performed.

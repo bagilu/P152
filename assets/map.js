@@ -10,7 +10,7 @@ const sources={},layers=[];
 sources.dem=demSource;
 registerSlopeProtocol();
 for(const d of layerCatalog){
- if(d.kind==='landform')continue;
+ if(d.kind==='landform'||d.kind==='route-shields')continue;
  if(d.kind==='boundary'){
  sources[d.id]={type:'geojson',data:{type:'FeatureCollection',features:[]}};
  layers.push({id:d.id,type:'fill',source:d.id,layout:{visibility:'none'},paint:{'fill-color':['match',['get','unit'],'fugang','#ac805c','yangmei','#d6a76c','dalun','#e5c57c','zhongli','#a7c48b','taoyuan-surface','#80b9be','#b8a1ce'],'fill-opacity':d.opacity}});
@@ -58,6 +58,7 @@ map.on('load',()=>{
  cb.type=g.id==='base'?'radio':'checkbox';cb.name=g.id==='base'?'basemap':d.id;cb.value=d.id;cb.checked=g.id==='base'?state.base===d.id:state.overlays.has(d.id);
  label.append(cb,document.createTextNode(' '+d.names[li]));div.append(label);
  if(g.id==='base'){cb.onchange=()=>{if(cb.checked)applyBase(d.id)};}
+ else if(d.kind==='route-shields'){mountNationalShields({map,d,div,cb,li,state});}
  else if(d.kind==='landform'){mountLandforms({map,d,div,cb,li,state});}
  else if(d.kind==='boundary'){mountBoundaries({map,d,div,cb,li,state});}
  else{cb.onchange=()=>{if(cb.checked)state.overlays.add(d.id);else state.overlays.delete(d.id);map.setLayoutProperty(d.id,'visibility',cb.checked?'visible':'none')};
