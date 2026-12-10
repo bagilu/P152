@@ -1,0 +1,282 @@
+{
+  "id": "2",
+  "seriesId": "taoyuan",
+  "reviewStatus": "draft",
+  "title": [
+    "桃園台地不是一個台地",
+    "The Taoyuan terrace group",
+    "桃園台地群"
+  ],
+  "objectives": [
+    [
+      "辨認桃園台地群的五個主要階面及其相對位置。",
+      "Recognize five principal surfaces and their relative positions.",
+      "桃園台地群の主な5つの面と相対位置を把握する。"
+    ],
+    [
+      "以共同尺度剖面比較階面與階崖，區分觀察與成因推論。",
+      "Compare surfaces and scarps on shared profile axes; distinguish observation from causal inference.",
+      "共通尺度の断面で地形面と崖を比較し、観察と成因の推論を区別する。"
+    ]
+  ],
+  "steps": [
+    {
+      "phase": "question",
+      "title": [
+        "一片台地，還是多個階面？",
+        "One terrace or many surfaces?",
+        "一つの台地か、複数の面か？"
+      ],
+      "body": [
+        "桃園台地群有多個地形面。今天不以行政區作為地形界線，而要尋找地形本身的證據。",
+        "The Taoyuan terrace group has several surfaces. Today we seek terrain evidence rather than use administrative boundaries as landform boundaries.",
+        "桃園台地群には複数の地形面がある。行政界ではなく地形そのものの証拠を探そう。"
+      ],
+      "task": [
+        "先觀察地圖上的桃園、中壢、楊梅與富岡，預測它們周圍的地形是否完全相同。",
+        "Locate Taoyuan, Zhongli, Yangmei and Fugang; predict whether their surrounding terrain is identical.",
+        "桃園・中壢・楊梅・富岡を探し、周辺の地形が同じか予想しよう。"
+      ],
+      "center": [
+        121.14,
+        24.95
+      ],
+      "zoom": 10,
+      "base": "EMAP6_OPENDATA",
+      "overlays": [],
+      "source": "https://gis.rchss.sinica.edu.tw/mapclub_20260911/"
+    },
+    {
+      "phase": "observation",
+      "title": [
+        "認識五個主要階面",
+        "Meet the five principal surfaces",
+        "主な5つの地形面"
+      ],
+      "body": [
+        "本課採用富岡面、楊梅面、大崙面、中壢面、桃園面的五階面分類。區域上大致由較高、較老的西南側向較低、較新的東北側排列；局部高程仍會變化。地圖文字只標示概略位置，不代表正式範圍。",
+        "This lesson uses five principal surfaces: Fugang, Yangmei, Dalun, Zhongli and Taoyuan. Broadly, older and higher surfaces lie toward the southwest and younger, lower ones toward the northeast, with local variation. Labels are approximate, not boundaries.",
+        "本課では富岡面・楊梅面・大崙面・中壢面・桃園面の5区分を用いる。概ね南西側が古く高く、北東側が新しく低いが、局地的な違いがある。地名は概略位置で境界ではない。"
+      ],
+      "task": [
+        "依序找出五個階面名稱，點選標籤查看來源；比較其相對位置。",
+        "Find all five surface labels, inspect their references and compare relative positions.",
+        "5つの面の名称と出典を確認し、相対位置を比較しよう。"
+      ],
+      "center": [
+        121.14,
+        24.95
+      ],
+      "zoom": 10.5,
+      "base": "blank",
+      "overlays": [
+        "elevation",
+        "hillshade",
+        "landform-surfaces"
+      ],
+      "source": "https://gis.rchss.sinica.edu.tw/mapclub_20260911/"
+    },
+    {
+      "phase": "comparison",
+      "title": [
+        "地形面與階崖",
+        "Surfaces and scarps",
+        "地形面と段丘崖"
+      ],
+      "body": [
+        "平緩地形面之間可能由相對陡峭的坡帶分隔。高程圖與陰影圖能提供候選位置，但不能單靠顏色認定某條坡帶就是階崖。",
+        "Relatively steep bands may separate gentle surfaces. Elevation and hillshade suggest candidate locations, but color alone cannot identify a scarp.",
+        "比較的平坦な面の間には急な斜面帯がある場合がある。標高・陰影図は候補を示すが、色だけで段丘崖とは断定できない。"
+      ],
+      "task": [
+        "比較坡度與陰影，找出一處平緩面及鄰近陡坡；若坡度圖無法載入，使用陰影及等高線。",
+        "Compare slope and hillshade to find a gentle surface beside a steep band; use hillshade and contours if slope tiles fail.",
+        "傾斜・陰影を比較し、緩斜面と隣接する急斜面を探す。傾斜図が使えない場合は陰影と等高線を使う。"
+      ],
+      "center": [
+        121.17,
+        24.96
+      ],
+      "zoom": 11,
+      "base": "EMAP5_OPENDATA",
+      "overlays": [
+        "hillshade",
+        "slope",
+        "landform-surfaces"
+      ],
+      "source": "https://gis.rchss.sinica.edu.tw/mapclub_20260911/"
+    },
+    {
+      "phase": "comparison",
+      "title": [
+        "用兩條剖面比較地形",
+        "Compare two terrain profiles",
+        "2本の地形断面を比較"
+      ],
+      "body": [
+        "沿較平緩面與橫越可能階崖的剖面，應以實際距離及同一高程尺度比較。剖面只能顯示取樣線的高程變化，不是階面邊界測量。",
+        "Compare a profile along a gentle surface with one across a possible scarp using actual distance and common elevation axes. Profiles describe sampled lines, not surveyed surface boundaries.",
+        "緩斜面に沿う断面と段丘崖候補を横切る断面を実距離・共通標高軸で比較する。断面は測線上の変化であり、境界測量ではない。"
+      ],
+      "task": [
+        "開啟地形剖面工具，自選兩條線，比較起伏與高程差；如果DEM不可用，改以等高線疏密比較並記錄限制。",
+        "Choose two profiles and compare relief and elevation differences. If DEM data are unavailable, compare contour spacing and note the limitation.",
+        "2本の測線を選び、起伏と標高差を比較する。DEMが利用できない場合は等高線間隔を比較し、制約を記録する。"
+      ],
+      "center": [
+        121.18,
+        24.96
+      ],
+      "zoom": 12,
+      "base": "EMAP5_OPENDATA",
+      "overlays": [
+        "landform-surfaces"
+      ],
+      "profileTask": true,
+      "source": "https://gis.rchss.sinica.edu.tw/mapclub_20260911/"
+    },
+    {
+      "phase": "explanation",
+      "title": [
+        "高度差告訴我們什麼？",
+        "What do elevation differences tell us?",
+        "標高差から何が分かるか？"
+      ],
+      "body": [
+        "階面的形成涉及古河道遷移、沉積與下切，也可能受到後期構造變形影響。因此較高較老是本區的概括趨勢，不是普遍定年法。單靠剖面不能判定年代或斷層。",
+        "Surface development involves ancestral channel migration, deposition and incision, and may be affected by later tectonic deformation. Higher and older is a regional tendency, not a universal dating method. A profile alone cannot establish age or faulting.",
+        "地形面の形成には古河道の移動・堆積・下刻が関わり、後の地殻変動の影響もあり得る。高いほど古いのは地域的傾向で、普遍的な年代判定法ではない。断面だけでは年代や断層を確定できない。"
+      ],
+      "task": [
+        "閱讀地形研究來源，說出一項地圖能支持的觀察與一項仍需額外證據的解釋。",
+        "Read the geomorphic reference and distinguish one map-supported observation from one explanation needing further evidence.",
+        "地形研究の出典を読み、地図で支持される観察と追加証拠が必要な説明を一つずつ挙げる。"
+      ],
+      "center": [
+        121.14,
+        24.94
+      ],
+      "zoom": 10.5,
+      "base": "blank",
+      "overlays": [
+        "elevation",
+        "hillshade",
+        "landform-surfaces"
+      ],
+      "source": "https://www.tem.tw/TEM2020/Seismogenic_fault/03Yangme_fault/2017_03Yangmei.docx.html"
+    },
+    {
+      "phase": "verification",
+      "title": [
+        "驗證你的地形判讀",
+        "Check your interpretation",
+        "地形判読を確認"
+      ],
+      "body": [
+        "五個主要階面是本課採用的區域分類；不同研究範圍可能包含其他地形面。請用多項證據辨識地形，避免將行政界、標籤位置或固定海拔當作正式邊界。",
+        "The five principal surfaces are the regional classification used here; broader studies may include additional units. Use multiple clues, not administrative lines, label anchors or fixed altitudes as boundaries.",
+        "5つの主要面は本課の地域区分で、広域研究では他の面を含む場合がある。行政界・地名位置・固定標高ではなく複数の証拠で判断する。"
+      ],
+      "task": [
+        "完成三道自我檢核，回顧兩條剖面的觀察結果。",
+        "Complete three self-checks and review your profile observations.",
+        "3問の確認問題に答え、断面比較を振り返る。"
+      ],
+      "center": [
+        121.14,
+        24.95
+      ],
+      "zoom": 10.5,
+      "base": "blank",
+      "overlays": [
+        "elevation",
+        "hillshade",
+        "landform-surfaces"
+      ],
+      "quiz": true,
+      "source": "https://gis.rchss.sinica.edu.tw/mapclub_20260911/"
+    }
+  ],
+  "quiz": [
+    {
+      "q": [
+        "本課五個主要階面的概括高低順序為何？",
+        "What is the broad higher-to-lower order of the five surfaces?",
+        "5つの主要面のおおまかな高→低の順序は？"
+      ],
+      "options": [
+        [
+          "富岡、楊梅、大崙、中壢、桃園",
+          "Fugang, Yangmei, Dalun, Zhongli, Taoyuan",
+          "富岡、楊梅、大崙、中壢、桃園"
+        ],
+        [
+          "桃園、中壢、大崙、楊梅、富岡",
+          "Taoyuan, Zhongli, Dalun, Yangmei, Fugang",
+          "桃園、中壢、大崙、楊梅、富岡"
+        ]
+      ],
+      "correct": 0,
+      "why": [
+        "這是區域性的相對高低趨勢，不表示各階面每一點都符合。",
+        "This is a regional tendency, not a rule for every point.",
+        "地域的な傾向であり、すべての地点に当てはまるわけではない。"
+      ]
+    },
+    {
+      "q": [
+        "比較不同長度的剖面，應如何設定座標軸？",
+        "How should profiles of different lengths be plotted?",
+        "長さの異なる断面の軸はどう設定する？"
+      ],
+      "options": [
+        [
+          "將每條線拉成相同長度",
+          "Stretch each line to the same length",
+          "すべて同じ長さに伸ばす"
+        ],
+        [
+          "使用共同距離與高程尺度",
+          "Use shared distance and elevation scales",
+          "距離と標高の尺度を統一する"
+        ]
+      ],
+      "correct": 1,
+      "why": [
+        "共同尺度才能合理比較高程變化與地形起伏。",
+        "Shared scales allow meaningful comparisons of elevation and relief.",
+        "共通尺度で標高変化と起伏を比較できる。"
+      ]
+    },
+    {
+      "q": [
+        "看到一條陡坡帶，能否單憑剖面斷定它是斷層崖？",
+        "Can a steep band alone prove a fault scarp?",
+        "急斜面だけで断層崖と断定できるか？"
+      ],
+      "options": [
+        [
+          "可以",
+          "Yes",
+          "はい"
+        ],
+        [
+          "不可以，須其他地質證據",
+          "No; additional geological evidence is needed",
+          "いいえ、追加の地質証拠が必要"
+        ]
+      ],
+      "correct": 1,
+      "why": [
+        "陡坡可能有多種形成原因，剖面只提供地形證據。",
+        "Steep slopes have multiple possible origins; profiles provide terrain evidence only.",
+        "急斜面には複数の成因があり、断面は地形の証拠に限られる。"
+      ]
+    }
+  ],
+  "references": [
+    "https://gis.rchss.sinica.edu.tw/mapclub_20260911/",
+    "https://www.tem.tw/TEM2020/Seismogenic_fault/03Yangme_fault/2017_03Yangmei.docx.html",
+    "https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id%3D%22083NCU00503006%22.&searchmode=basic"
+  ]
+}

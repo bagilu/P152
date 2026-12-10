@@ -52,3 +52,5 @@ V0.011: check 50 m–50 km limits, endpoint and distance math, tile pixel addres
 V0.011.1: verify cursor/chart/map alignment at A and B, responsive SVG scaling, touch and keyboard range, gap samples, near-line map selection, clear/new/close, stale async results, and lesson interaction. Static integration checks only; live DEM and browser tests remain pending.
 
 V0.011.2: verify three profiles with unequal lengths, shared axes, delete/reuse color, map selection among profiles, cancellation during DEM loading, failed data, mobile layout and lesson regression. Static patch checks only; live browser validation pending.
+
+V0.012: lesson 2 catalog links, six phases/tasks, three quiz answers, trilingual arrays, existing layer IDs, profile task, teacher registry association, lesson 1 regression. Source-supported draft; DEM and browser behavior, expert review and SDS audit pending.

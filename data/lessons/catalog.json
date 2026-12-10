@@ -43,7 +43,10 @@
             "Explore distinct surfaces and scarps.",
             "異なる段丘面と崖を知る。"
           ],
-          "status": "planned"
+          "status": "draft",
+          "file": "terrace-group.json",
+          "steps": 6,
+          "quiz": 3
         },
         {
           "id": "3",

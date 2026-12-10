@@ -12,6 +12,16 @@
       ],
       "href": "explore.html?lesson=1",
       "reviewStatus": "draft"
+    },
+    {
+      "id": "2",
+      "title": [
+        "桃園台地不是一個台地",
+        "The Taoyuan terrace group",
+        "桃園台地群"
+      ],
+      "href": "explore.html?lesson=2",
+      "reviewStatus": "draft"
     }
   ]
 }
