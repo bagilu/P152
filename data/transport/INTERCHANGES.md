@@ -1,0 +1,3 @@
+# Freeway interchanges — pending official snapshot
+Source: https://data.gov.tw/dataset/166496 (Freeway Bureau, WGS84, data through 2023, Open Government Data License 1.0).
+Download all eleven CSV resources from the source page. Preserve facility name, mileage, route and coordinates; check coordinate order, encoding, duplicates, elevated/planar route distinctions and subsequent opening changes. Exclude service areas and other non-interchange facilities. Classify system interchanges by official facility names or corroborated records; do not infer from line crossings. Publish only checked Point FeatureCollection as interchanges.geojson with properties name, route, mileage, kind (ordinary/system), sourceYear (2023), and record provenance. No snapshot exists in this commit.

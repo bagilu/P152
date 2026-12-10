@@ -18,6 +18,8 @@ const layerCatalog=[
 {id:'TOWN',group:'admin',names:['鄉鎮市區界','Township boundaries','郷鎮市区境界'],max:17},
 {"id":"national","names":["高速公路","National freeways","国道高速道路"],"color":"#218539","dataset":73232,"point":false,"group":"transport","kind":"transport","opacity":0.95},
 {id:'national-shields',group:'transport',names:['國道編號','Freeway route shields','国道番号'],kind:'route-shields'},
+{id:'interchanges',group:'transport',names:['一般交流道','Interchanges','一般インターチェンジ'],kind:'interchange'},
+{id:'system-interchanges',group:'transport',names:['系統交流道','System interchanges','ジャンクション'],kind:'interchange'},
 {"id":"express","names":["快速公路","Expressways","快速道路"],"color":"#d53636","dataset":73232,"point":false,"group":"transport","kind":"transport","opacity":0.95},
 {"id":"provincial","names":["一般省道","Provincial highways","一般省道"],"color":"#2866ba","dataset":73232,"point":false,"group":"transport","kind":"transport","opacity":0.95},
 {"id":"hsr","names":["高鐵","High-speed rail","高速鉄道"],"color":"#8544ad","dataset":73221,"point":false,"group":"transport","kind":"transport","opacity":0.95},
