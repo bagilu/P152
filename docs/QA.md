@@ -44,3 +44,5 @@ V0.009.2: source geometries all valid and nonempty, transformed coordinates pass
 V0.009.3: verify road number normalization against uploaded snapshot, shield visibility independent of road, zoom 8–17 collision behavior, mobile and missing-data retry. No browser verification performed.
 
 V0.009.4: test both interchange toggles, symbols, labels, source year, route and mileage popup; check duplicate nodes and operational changes against official records. Missing snapshot is reported. Actual data and browser validation pending.
+
+V0.010: validate catalog links, planned course unavailable, phase and task progress, back/next, quiz and language switching, existing free exploration unchanged. Review course accuracy and external layers before publication. Browser validation pending.

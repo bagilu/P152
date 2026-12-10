@@ -29,7 +29,8 @@
         121.2,
         24.96
       ],
-      "zoom": 10
+      "zoom": 10,
+      "phase": "question"
     },
     {
       "title": [
@@ -55,7 +56,8 @@
         121.17,
         24.96
       ],
-      "zoom": 10
+      "zoom": 10,
+      "phase": "observation"
     },
     {
       "title": [
@@ -82,7 +84,8 @@
         121.18,
         24.93
       ],
-      "zoom": 11
+      "zoom": 11,
+      "phase": "comparison"
     },
     {
       "title": [
@@ -108,7 +111,8 @@
         121.14,
         24.93
       ],
-      "zoom": 11.5
+      "zoom": 11.5,
+      "phase": "comparison"
     },
     {
       "title": [
@@ -136,7 +140,8 @@
         24.95
       ],
       "zoom": 11,
-      "source": "https://gis.rchss.sinica.edu.tw/mapclub_20260911/"
+      "source": "https://gis.rchss.sinica.edu.tw/mapclub_20260911/",
+      "phase": "explanation"
     },
     {
       "title": [
@@ -165,7 +170,8 @@
         24.95
       ],
       "zoom": 10.5,
-      "quiz": true
+      "quiz": true,
+      "phase": "verification"
     }
   ],
   "quiz": [
@@ -222,5 +228,18 @@
   ],
   "references": [
     "https://gis.rchss.sinica.edu.tw/mapclub_20260911/"
+  ],
+  "seriesId": "taoyuan",
+  "objectives": [
+    [
+      "比較平原、台地與丘陵的相對高程及地形起伏。",
+      "Compare relative elevation and relief of plains, terraces and hills.",
+      "平野・台地・丘陵の相対標高と起伏を比較する。"
+    ],
+    [
+      "以多種圖層辨識可能的階崖，並說明證據限制。",
+      "Use multiple layers to identify possible scarps and explain limitations.",
+      "複数のレイヤーで段丘崖の候補を見つけ、証拠の限界を説明する。"
+    ]
   ]
 }

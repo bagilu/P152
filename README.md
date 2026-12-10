@@ -38,3 +38,5 @@ V0.009.2: approved green national, red express, blue provincial roads; white cas
 V0.009.3: independent national route shields, candidate points sampled on official geometry, grid thinning and MapLibre collision avoidance, zoom >=8, three languages. No physical sign coordinates implied. Road snapshot still needs deployment; route-number parsing must be checked against actual values; unrecognized codes are reported, not guessed. Shared snapshot promise avoids duplicate fetch.
 
 V0.009.4: independent ordinary/system interchange layers, circle/diamond icons, names from zoom 12 and popups. Official source dataset 166496 identified (2023); 11 CSV links inaccessible in current web tool, actual records not retrieved or deployed. Browser test pending. No invented coordinates.
+
+V0.010: course-first development; five-course Taoyuan series catalog (lesson 1 draft available; 2–5 planned), reusable catalog-driven lesson loading, five inquiry phases, learning objectives, session-only self-reported task progress, existing quiz feedback and teacher credits. Transport development paused; existing layers preserved. No persistent student records. Browser and SDS audit pending.

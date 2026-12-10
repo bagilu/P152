@@ -78,6 +78,6 @@ map.on('load',()=>{
  }panel.append(details);
  }
  document.querySelector('#reset').onclick=()=>map.easeTo(initial);
- if(new URLSearchParams(location.search).get('lesson')==='1')mountLesson({map,li,panel,layerCatalog});
+ const lessonId=new URLSearchParams(location.search).get('lesson');if(lessonId)mountLesson({map,li,panel,layerCatalog,lessonId});
 });
 }catch(e){status.textContent=t(29);}

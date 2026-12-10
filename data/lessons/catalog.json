@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "series": [
+    {
+      "id": "taoyuan",
+      "title": [
+        "認識桃園台地",
+        "Explore the Taoyuan terraces",
+        "桃園台地を知る"
+      ],
+      "description": [
+        "從身邊的地景出發，以地圖證據理解自然與人文地理。",
+        "Start with familiar landscapes and use map evidence to understand physical and human geography.",
+        "身近な景観から、地図の証拠で自然・人文地理を理解する。"
+      ],
+      "courses": [
+        {
+          "id": "1",
+          "title": [
+            "什麼是台地？",
+            "What is a terrace?",
+            "台地とは？"
+          ],
+          "summary": [
+            "從高程、坡度與地形陰影認識台地。",
+            "Explore terraces through elevation, slope and hillshade.",
+            "標高・傾斜・陰影から台地を学ぶ。"
+          ],
+          "status": "draft",
+          "file": "terrace.json",
+          "steps": 6,
+          "quiz": 2
+        },
+        {
+          "id": "2",
+          "title": [
+            "桃園台地不是一個台地",
+            "The Taoyuan terrace group",
+            "桃園台地群"
+          ],
+          "summary": [
+            "認識不同階面與階崖。",
+            "Explore distinct surfaces and scarps.",
+            "異なる段丘面と崖を知る。"
+          ],
+          "status": "planned"
+        },
+        {
+          "id": "3",
+          "title": [
+            "桃園台地是如何形成的？",
+            "How did the Taoyuan terraces form?",
+            "桃園台地はどう形成されたか？"
+          ],
+          "summary": [
+            "沉積、侵蝕與河流下切。",
+            "Deposition, erosion and river incision.",
+            "堆積・侵食・河川の下刻。"
+          ],
+          "status": "planned"
+        },
+        {
+          "id": "4",
+          "title": [
+            "為什麼桃園有這麼多埤塘？",
+            "Why does Taoyuan have so many ponds?",
+            "桃園にため池が多いのはなぜ？"
+          ],
+          "summary": [
+            "地形、水資源與生活。",
+            "Terrain, water resources and life.",
+            "地形・水資源・暮らし。"
+          ],
+          "status": "planned"
+        },
+        {
+          "id": "5",
+          "title": [
+            "地形如何影響城市發展？",
+            "How does terrain shape urban development?",
+            "地形は都市の発展にどう影響するか？"
+          ],
+          "summary": [
+            "聚落與土地利用的空間關係。",
+            "Spatial patterns of settlement and land use.",
+            "集落と土地利用の空間関係。"
+          ],
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
