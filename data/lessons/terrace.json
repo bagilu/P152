@@ -71,9 +71,9 @@
         "陰影図は模擬光で尾根・谷・崖を示す。台地面は比較的緩く、縁辺は急なことがある。陰影は傾斜角ではない。"
       ],
       "task": [
-        "比較平緩區與地形起伏明顯的區域。",
-        "Compare gentle surfaces and areas of stronger relief.",
-        "平坦部と起伏の大きい場所を比較しよう。"
+        "比較平緩區與地形起伏明顯的區域；使用地形剖面工具，選兩點跨越可能的階崖。",
+        "Compare gentle and rugged areas; use the profile tool to choose two points across a possible scarp.",
+        "平坦部と起伏の大きい場所を比較し、地形断面ツールで段丘崖の候補を横切る2点を選ぼう。"
       ],
       "base": "blank",
       "overlays": [
@@ -85,7 +85,8 @@
         24.93
       ],
       "zoom": 11,
-      "phase": "comparison"
+      "phase": "comparison",
+      "profileTask": true
     },
     {
       "title": [

@@ -46,3 +46,5 @@ V0.009.3: verify road number normalization against uploaded snapshot, shield vis
 V0.009.4: test both interchange toggles, symbols, labels, source year, route and mileage popup; check duplicate nodes and operational changes against official records. Missing snapshot is reported. Actual data and browser validation pending.
 
 V0.010: validate catalog links, planned course unavailable, phase and task progress, back/next, quiz and language switching, existing free exploration unchanged. Review course accuracy and external layers before publication. Browser validation pending.
+
+V0.011: check 50 m–50 km limits, endpoint and distance math, tile pixel addressing, missing data, cancellation, mobile panel overlap, lesson integration and free exploration regression. Source repository and z12 configuration confirmed; live tiles and browser rendering not verified. No SDS pass claim.

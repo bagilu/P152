@@ -77,7 +77,8 @@ map.on('load',()=>{
  const source=document.createElement('a');source.href='https://github.com/OsmHackTW/terrain-rgb';source.textContent='MOI 20m / OsmHackTW Terrain-RGB';legend.append(source);details.append(legend);
  }panel.append(details);
  }
+ const profile=mountTerrainProfile({map,li,panel});
  document.querySelector('#reset').onclick=()=>map.easeTo(initial);
- const lessonId=new URLSearchParams(location.search).get('lesson');if(lessonId)mountLesson({map,li,panel,layerCatalog,lessonId});
+ const lessonId=new URLSearchParams(location.search).get('lesson');if(lessonId)mountLesson({map,li,panel,layerCatalog,lessonId,profile});
 });
 }catch(e){status.textContent=t(29);}
