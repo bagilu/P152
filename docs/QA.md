@@ -60,3 +60,5 @@ V0.013: check lesson 3 entry, trilingual steps/quiz, stage slider/buttons, model
 V0.014: check lesson 4 catalog/registry, trilingual fields, orthophoto fallbacks, four model states, controls and accessible labels, profile task, source links and prior lessons. Static schema checks only; live browser, imagery and SDS audit pending.
 
 V0.015: validate all five catalog entries, lesson 5 layer IDs and trilingual fields, three quiz answers, source links, profile task, imagery fallback, teacher registry and prior lessons. Static schema checks only. Live browser, DEM, imagery, expert review and SDS audit pending.
+
+V0.016: check five lessons in both modes, mode switching preserves self-learning answers and current camera, step navigation resets reveal state, answer reveal/hide, mobile layout, reference links and profile/model integration. Static patch checks only; browser, link, professional review and SDS audit pending.

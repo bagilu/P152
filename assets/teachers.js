@@ -8,7 +8,7 @@
  const safeLink=value=>{try{const u=new URL(value);return u.protocol==='https:'?u.href:null}catch{return null}};
  let registryPromise;
  function registry(){
- if(!registryPromise)registryPromise=fetch('data/teachers/registry.json?v=0.015').then(r=>{if(!r.ok)throw Error('Registry unavailable');return r.json()}).then(r=>{
+ if(!registryPromise)registryPromise=fetch('data/teachers/registry.json?v=0.016').then(r=>{if(!r.ok)throw Error('Registry unavailable');return r.json()}).then(r=>{
  if(!Array.isArray(r.teachers)||!Array.isArray(r.assignments)||!Array.isArray(r.courses))throw Error('Invalid registry');
  const teachers=r.teachers.filter(t=>t.publicationStatus==='published'&&t.consentConfirmed===true&&typeof t.id==='string'&&local(t.name));
  const ids=new Set(teachers.map(t=>t.id)),courses=new Set(r.courses.map(c=>c.id));
