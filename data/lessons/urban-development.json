@@ -1,0 +1,275 @@
+{
+  "id": "5",
+  "seriesId": "taoyuan",
+  "reviewStatus": "draft",
+  "title": [
+    "地形如何影響城市發展？",
+    "How does terrain shape urban development?",
+    "地形は都市の発展にどう影響するか？"
+  ],
+  "objectives": [
+    [
+      "比較台地、丘陵與沿海地區的聚落和土地利用。",
+      "Compare settlements and land use on terraces, hills and coastal plains.",
+      "台地・丘陵・沿岸平野の集落と土地利用を比較する。"
+    ],
+    [
+      "區分自然條件、交通、產業及政策對都市發展的可能影響，辨認證據限制。",
+      "Distinguish possible influences of terrain, transport, industry and policy; identify evidence limits.",
+      "自然条件・交通・産業・政策の影響を区別し、証拠の限界を把握する。"
+    ]
+  ],
+  "steps": [
+    {
+      "phase": "question",
+      "title": [
+        "都市為何出現在這裡？",
+        "Why did cities grow here?",
+        "なぜここに都市が発達したか？"
+      ],
+      "body": [
+        "桃園與中壢是重要的都市中心。台地平緩面提供部分建設條件，但不能只用地形解釋都市位置與規模。",
+        "Taoyuan and Zhongli are major urban centers. Gentle terrace surfaces provide some favorable building conditions, but terrain alone cannot explain urban location and size.",
+        "桃園・中壢は主要都市中心である。緩やかな台地面は建設条件の一つだが、地形だけでは都市の位置・規模を説明できない。"
+      ],
+      "task": [
+        "找出桃園、中壢及楊梅，在通用電子地圖比較聚落連續程度，提出一個可能解釋。",
+        "Locate Taoyuan, Zhongli and Yangmei; compare settlement continuity and propose an explanation.",
+        "桃園・中壢・楊梅を探し、集落の連続性を比較して仮説を立てる。"
+      ],
+      "center": [
+        121.18,
+        24.96
+      ],
+      "zoom": 10,
+      "base": "EMAP6_OPENDATA",
+      "overlays": [
+        "TOWN"
+      ],
+      "source": "https://investtaiwan.nat.gov.tw/showInvestInfoPage?IIFCity=3&lang=cht"
+    },
+    {
+      "phase": "observation",
+      "title": [
+        "地形與建成區",
+        "Terrain and built-up areas",
+        "地形と市街地"
+      ],
+      "body": [
+        "桃園區以台地為主，東北隅虎頭山一帶為丘陵。地形起伏可能影響建設成本與空間配置，但影像不能直接證明成本或發展原因。",
+        "Taoyuan District is largely terrace terrain, with hills near Hutoushan in the northeast. Relief can influence construction and spatial layout, but imagery alone cannot establish costs or causes.",
+        "桃園区は主に台地で、北東の虎頭山付近は丘陵である。起伏は建設費や配置に影響し得るが、画像だけで費用・原因は確定できない。"
+      ],
+      "task": [
+        "切換正射影像、等高線與高程圖，比較桃園市區和虎頭山附近；記錄建物與坡地的可見差異。",
+        "Switch between imagery, contours and elevation to compare central Taoyuan and Hutoushan; record visible differences.",
+        "正射画像・等高線・標高を切り替え、市街地と虎頭山付近の見える違いを記録する。"
+      ],
+      "center": [
+        121.32,
+        25.005
+      ],
+      "zoom": 12,
+      "base": "PHOTO2",
+      "overlays": [],
+      "source": "https://www.tycg.gov.tw/cp.aspx?n=38"
+    },
+    {
+      "phase": "comparison",
+      "title": [
+        "中壢：河川與都市",
+        "Zhongli: rivers and the city",
+        "中壢：河川と都市"
+      ],
+      "body": [
+        "中壢區公所指出，核心市區位於老街溪與新街溪之間。河川既可能提供資源，也可能帶來洪水及跨河交通限制；個別風險需官方資料。",
+        "Zhongli's district office places the urban core between the Laojie and Xinjie streams. Rivers can provide resources and pose flood or crossing constraints; specific risks require official evidence.",
+        "中壢区公所によれば中心市街地は老街渓と新街渓の間にある。河川は資源にも洪水・横断の制約にもなり得る。個別リスクは公式資料が必要。"
+      ],
+      "task": [
+        "在底圖尋找兩條溪流與市中心；用剖面比較河谷附近及相對平緩地面。DEM失效時改看等高線。",
+        "Locate both streams and the urban core on the basemap; compare valley and gentle surfaces using profiles or contours if DEM fails.",
+        "地図で両河川と中心市街地を探し、断面または等高線で谷と平坦面を比較する。"
+      ],
+      "center": [
+        121.22,
+        24.96
+      ],
+      "zoom": 13,
+      "base": "EMAP5_OPENDATA",
+      "overlays": [
+        "hillshade"
+      ],
+      "source": "https://www.zhongli.tycg.gov.tw/cp.aspx?n=6357",
+      "profileTask": true
+    },
+    {
+      "phase": "comparison",
+      "title": [
+        "同樣平緩，為何用途不同？",
+        "Similar terrain, different land uses",
+        "似た地形でも異なる土地利用"
+      ],
+      "body": [
+        "平緩地形也可以是農田、埤塘、住宅或工業用地。地形適宜性不等於開發必然性，還須考慮水源、歷史、地權、需求及規劃。",
+        "Gentle land may support farming, ponds, housing or industry. Suitability is not inevitability; water, history, tenure, demand and planning also matter.",
+        "平坦地は農地・ため池・住宅・工業にも利用される。適性は開発の必然性ではなく、水源・歴史・土地所有・需要・計画も関わる。"
+      ],
+      "task": [
+        "比較新屋農業地景與中壢市區的影像，列出兩項可見差異。影像失效時用通用底圖，不估算土地比例。",
+        "Compare Xinwu's agricultural landscape with urban Zhongli; note two visible differences. If imagery fails, use the general map; do not estimate land-use shares.",
+        "新屋の農業景観と中壢市街地を比較し、見える違いを二つ記録する。画像欠測時は一般地図を使い、面積割合を推定しない。"
+      ],
+      "center": [
+        121.1,
+        24.98
+      ],
+      "zoom": 12,
+      "base": "PHOTO2",
+      "overlays": [],
+      "source": "https://investtaiwan.nat.gov.tw/showInvestInfoPage?IIFCity=3&lang=cht"
+    },
+    {
+      "phase": "explanation",
+      "title": [
+        "交通、產業與都市計畫",
+        "Transport, industry and planning",
+        "交通・産業・都市計画"
+      ],
+      "body": [
+        "桃園市的都市發展政策涉及桃園、中壢車站周邊更新、交通建設及產業用地。航空城亦呈現機場區位與政策規劃的影響。計畫範圍不等於已完成建設，也不證明單一因果關係。",
+        "Urban policy includes station-area renewal, transport and industrial land. Airport City illustrates the influence of airport location and planning. A plan boundary does not establish completed construction or a single causal relationship.",
+        "都市政策には駅周辺再生・交通整備・産業用地が含まれる。航空城は空港立地と計画の影響を示す。計画範囲は完成状況や単一の因果関係を示さない。"
+      ],
+      "task": [
+        "在底圖找到桃園機場與附近聚落，再閱讀官方計畫範圍；區分目前影像可見設施與規劃內容。",
+        "Locate the airport and nearby settlements on the basemap; read the official plan extent and distinguish visible facilities from planned development.",
+        "空港と周辺集落を探し、公式計画範囲を読み、見える施設と計画内容を区別する。"
+      ],
+      "center": [
+        121.23,
+        25.08
+      ],
+      "zoom": 11,
+      "base": "EMAP6_OPENDATA",
+      "overlays": [],
+      "source": "https://airport-city.caa.gov.tw/PlanRange.aspx?a=1511"
+    },
+    {
+      "phase": "verification",
+      "title": [
+        "綜合判讀：自然與人文",
+        "Synthesis: nature and society",
+        "総合判読：自然と人文"
+      ],
+      "body": [
+        "都市地理需要多項證據。地形圖、影像、歷史紀錄、人口與產業統計、都市計畫皆有不同用途；空間共存不等於因果關係。",
+        "Urban geography requires multiple lines of evidence. Terrain maps, imagery, historical records, statistics and plans serve different purposes; spatial association alone is not causation.",
+        "都市地理には複数の証拠が必要。地形図・画像・史料・統計・計画には異なる役割があり、空間的関連だけでは因果関係を証明できない。"
+      ],
+      "task": [
+        "完成三題檢核，並提出一項地形觀察、一項人文因素及一項仍需查證的假設，總結五堂課。",
+        "Complete three checks and identify one terrain observation, one human factor and one hypothesis requiring evidence; summarize the series.",
+        "3問に答え、地形観察・人文要因・追加検証が必要な仮説を一つずつ挙げ、全5課をまとめる。"
+      ],
+      "center": [
+        121.17,
+        24.99
+      ],
+      "zoom": 10,
+      "base": "EMAP6_OPENDATA",
+      "overlays": [
+        "TOWN",
+        "landform-regions"
+      ],
+      "source": "https://urdb.tycg.gov.tw/News_Content.aspx?n=15598&s=1090647",
+      "quiz": true
+    }
+  ],
+  "quiz": [
+    {
+      "q": [
+        "平緩台地是否必然發展為都市？",
+        "Must gentle terraces become cities?",
+        "平坦な台地は必ず都市になるか？"
+      ],
+      "options": [
+        [
+          "是",
+          "Yes",
+          "はい"
+        ],
+        [
+          "否，還有其他自然與人文因素",
+          "No; other physical and human factors matter",
+          "いいえ、他の自然・人文要因も関わる"
+        ]
+      ],
+      "correct": 1,
+      "why": [
+        "地形提供條件，不單獨決定土地利用。",
+        "Terrain provides conditions, not a sole determinant of land use.",
+        "地形は条件の一つで、土地利用を単独で決めない。"
+      ]
+    },
+    {
+      "q": [
+        "中壢核心市區位於哪兩條河流之間？",
+        "Which streams flank Zhongli's urban core?",
+        "中壢中心市街地はどの河川の間にあるか？"
+      ],
+      "options": [
+        [
+          "老街溪與新街溪",
+          "Laojie and Xinjie streams",
+          "老街渓と新街渓"
+        ],
+        [
+          "淡水河與基隆河",
+          "Tamsui and Keelung rivers",
+          "淡水河と基隆河"
+        ]
+      ],
+      "correct": 0,
+      "why": [
+        "中壢區公所的地理環境介紹有此記載。",
+        "This is documented by the Zhongli District Office.",
+        "中壢区公所の地理環境紹介に記載されている。"
+      ]
+    },
+    {
+      "q": [
+        "航空城計畫範圍能否直接視為已完成的建成區？",
+        "Does the Airport City plan boundary prove completed development?",
+        "航空城の計画範囲は完成済み市街地を示すか？"
+      ],
+      "options": [
+        [
+          "可以",
+          "Yes",
+          "はい"
+        ],
+        [
+          "不可以，須核對建設現況",
+          "No; actual construction status must be checked",
+          "いいえ、整備状況の確認が必要"
+        ]
+      ],
+      "correct": 1,
+      "why": [
+        "計畫與現況是不同種類的地理資料。",
+        "Plans and actual conditions are different types of geographic evidence.",
+        "計画と現況は異なる種類の地理資料である。"
+      ]
+    }
+  ],
+  "references": [
+    "https://www.tycg.gov.tw/cp.aspx?n=38",
+    "https://www.zhongli.tycg.gov.tw/cp.aspx?n=6357",
+    "https://investtaiwan.nat.gov.tw/showInvestInfoPage?IIFCity=3&lang=cht",
+    "https://urdb.tycg.gov.tw/cp.aspx?n=10699",
+    "https://airport-city.caa.gov.tw/PlanRange.aspx?a=1511",
+    "https://tymap.tycg.gov.tw/",
+    "https://urdb.tycg.gov.tw/News_Content.aspx?n=15598&s=1090647"
+  ]
+}

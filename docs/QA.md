@@ -58,3 +58,5 @@ V0.012: lesson 2 catalog links, six phases/tasks, three quiz answers, trilingual
 V0.013: check lesson 3 entry, trilingual steps/quiz, stage slider/buttons, model removal on navigation, profile task, source links, lesson 1–2 regression. No timed autoplay; manual frame control. Static data checks performed; browser and source interpretation review pending.
 
 V0.014: check lesson 4 catalog/registry, trilingual fields, orthophoto fallbacks, four model states, controls and accessible labels, profile task, source links and prior lessons. Static schema checks only; live browser, imagery and SDS audit pending.
+
+V0.015: validate all five catalog entries, lesson 5 layer IDs and trilingual fields, three quiz answers, source links, profile task, imagery fallback, teacher registry and prior lessons. Static schema checks only. Live browser, DEM, imagery, expert review and SDS audit pending.

@@ -42,6 +42,16 @@
       ],
       "href": "explore.html?lesson=4",
       "reviewStatus": "draft"
+    },
+    {
+      "id": "5",
+      "title": [
+        "地形如何影響城市發展？",
+        "How does terrain shape urban development?",
+        "地形は都市の発展にどう影響するか？"
+      ],
+      "href": "explore.html?lesson=5",
+      "reviewStatus": "draft"
     }
   ]
 }

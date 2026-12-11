@@ -94,7 +94,10 @@
             "Spatial patterns of settlement and land use.",
             "集落と土地利用の空間関係。"
           ],
-          "status": "planned"
+          "status": "draft",
+          "file": "urban-development.json",
+          "steps": 6,
+          "quiz": 3
         }
       ]
     }
