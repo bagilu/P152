@@ -29,7 +29,8 @@
           "status": "draft",
           "file": "terrace.json",
           "steps": 6,
-          "quiz": 2
+          "quiz": 2,
+          "cover": "assets/covers/lesson-1.svg"
         },
         {
           "id": "2",
@@ -46,7 +47,8 @@
           "status": "draft",
           "file": "terrace-group.json",
           "steps": 6,
-          "quiz": 3
+          "quiz": 3,
+          "cover": "assets/covers/lesson-2.svg"
         },
         {
           "id": "3",
@@ -63,7 +65,8 @@
           "status": "draft",
           "file": "terrace-evolution.json",
           "steps": 6,
-          "quiz": 3
+          "quiz": 3,
+          "cover": "assets/covers/lesson-3.svg"
         },
         {
           "id": "4",
@@ -80,7 +83,8 @@
           "status": "draft",
           "file": "ponds.json",
           "steps": 6,
-          "quiz": 3
+          "quiz": 3,
+          "cover": "assets/covers/lesson-4.svg"
         },
         {
           "id": "5",
@@ -97,7 +101,8 @@
           "status": "draft",
           "file": "urban-development.json",
           "steps": 6,
-          "quiz": 3
+          "quiz": 3,
+          "cover": "assets/covers/lesson-5.svg"
         }
       ]
     }

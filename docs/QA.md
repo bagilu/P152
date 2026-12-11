@@ -62,3 +62,5 @@ V0.014: check lesson 4 catalog/registry, trilingual fields, orthophoto fallbacks
 V0.015: validate all five catalog entries, lesson 5 layer IDs and trilingual fields, three quiz answers, source links, profile task, imagery fallback, teacher registry and prior lessons. Static schema checks only. Live browser, DEM, imagery, expert review and SDS audit pending.
 
 V0.016: check five lessons in both modes, mode switching preserves self-learning answers and current camera, step navigation resets reveal state, answer reveal/hide, mobile layout, reference links and profile/model integration. Static patch checks only; browser, link, professional review and SDS audit pending.
+
+V0.017: verify all five local SVG covers, responsive card grid, missing-cover fallback, trilingual titles/counts/status, both course links, keyboard focus, and unchanged exploration workspace. Static catalog and SVG path checks only; browser screenshot and SDS review pending.
